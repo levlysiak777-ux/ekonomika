@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T13:53:01.704Z",
+  "generatedAt": "2026-11-30T16:24:44.001Z",
   "items": {
     "nbpMeetings": {
       "dates": [
@@ -7,7 +7,7 @@
       ],
       "source": "nbp.pl",
       "url": "https://nbp.pl/polityka-pieniezna/rada-polityki-pienieznej/harmonogram-rpp/",
-      "checkedAt": "2026-11-29T13:52:41.656Z"
+      "checkedAt": "2026-11-30T16:24:07.707Z"
     },
     "nbpRate": {
       "value": 3.75,
@@ -15,7 +15,7 @@
       "prev": null,
       "source": "NBP",
       "url": "https://static.nbp.pl/dane/stopy/stopy_procentowe.xml",
-      "checkedAt": "2026-11-29T13:52:42.056Z"
+      "checkedAt": "2026-11-30T16:24:08.530Z"
     },
     "ecbMeetings": {
       "dates": [
@@ -39,7 +39,7 @@
       ],
       "source": "www.ecb.europa.eu",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-      "checkedAt": "2026-11-29T13:52:42.412Z"
+      "checkedAt": "2026-11-30T16:24:09.064Z"
     },
     "euInflation": {
       "value": 4,
@@ -64,7 +64,7 @@
       ],
       "source": "www.federalreserve.gov",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "checkedAt": "2026-11-29T13:52:42.038Z"
+      "checkedAt": "2026-11-30T16:24:08.334Z"
     },
     "ecbRate": {
       "value": 2.5,
@@ -72,7 +72,7 @@
       "prev": 2.25,
       "source": "ECB",
       "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
-      "checkedAt": "2026-11-29T13:52:43.972Z"
+      "checkedAt": "2026-11-30T16:24:11.617Z"
     },
     "plInflation": {
       "value": 3.5,
@@ -80,7 +80,7 @@
       "prev": 4.1,
       "source": "GUS",
       "url": "https://api-dbw.stat.gov.pl/",
-      "checkedAt": "2026-11-29T13:53:01.703Z"
+      "checkedAt": "2026-11-30T16:24:43.998Z"
     },
     "usUnemployment": {
       "period": "2026-10",
@@ -88,7 +88,7 @@
       "prev": 4.2,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/UNRATE",
-      "checkedAt": "2026-11-29T13:52:42.177Z"
+      "checkedAt": "2026-11-30T16:24:08.583Z"
     },
     "fedRate": {
       "value": 4,
@@ -98,7 +98,7 @@
       "prevLow": 3.5,
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-      "checkedAt": "2026-11-29T13:52:42.031Z"
+      "checkedAt": "2026-11-30T16:24:08.606Z"
     },
     "usInflation": {
       "period": "2026-09",
@@ -106,7 +106,7 @@
       "prev": 3.4,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/CPIAUCNS",
-      "checkedAt": "2026-11-29T13:52:44.457Z"
+      "checkedAt": "2026-11-30T16:24:08.576Z"
     },
     "euReleases": {
       "events": [
@@ -128,7 +128,7 @@
       ],
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar",
-      "checkedAt": "2026-11-29T13:52:42.392Z"
+      "checkedAt": "2026-11-30T16:24:09.030Z"
     },
     "earnings": {
       "events": [
@@ -146,11 +146,16 @@
           "date": "2026-12-10",
           "name": "Costco Wholesale",
           "when": "после закрытия биржи в США"
+        },
+        {
+          "date": "2026-12-14",
+          "name": "Oracle",
+          "when": "после закрытия биржи в США"
         }
       ],
       "source": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/earnings",
-      "checkedAt": "2026-11-29T13:52:42.476Z"
+      "checkedAt": "2026-11-30T16:24:09.014Z"
     },
     "usReleases": {
       "events": [
@@ -167,34 +172,41 @@
       ],
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/releases/calendar",
-      "checkedAt": "2026-11-29T13:52:47.699Z"
+      "checkedAt": "2026-11-30T16:24:14.583Z"
     },
     "news": {
       "list": [
         {
-          "title": "Демократы США нацелились на налоговую лазейку миллиардеров",
+          "title": "ВВП Нигерии вырос максимально за 5 лет в III квартале 2026",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3487139",
-          "time": "2026-11-29T12:50:28.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-93CH-3488088",
+          "time": "2026-11-30T14:01:56.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "ОПЕК+ сохранит квоты на нефть в первом квартале 2027 года",
+          "title": "ВВП Индии во II квартале вырос на 7,9% на фоне роста промышленности",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3487134",
-          "time": "2026-11-29T10:37:24.000Z",
+          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3487531",
+          "time": "2026-11-30T11:05:11.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "В Беларуси заблокируют Spotify из-за неуплаты налогов",
-          "text": "Налоговая Беларуси с лета требовала от Spotify уплатить в бюджет НДС по ставке в 20%. С 1 декабря сервис обещают заблокировать.",
-          "url": "https://www.dw.com/ru/в-беларуси-заблокируют-spotify-из-за-неуплаты-налогов/a-80083247?maca=rus-rss-ru-eco-6382-xml-mrss",
-          "time": "2026-11-28T03:25:00.000Z",
-          "source": "DW"
+          "title": "Инфляция в Италии в ноябре осталась на уровне 5,5%",
+          "text": null,
+          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3487477",
+          "time": "2026-11-30T10:11:46.000Z",
+          "source": "Investing.com"
+        },
+        {
+          "title": "5 главных событий на рынках на этой неделе",
+          "text": null,
+          "url": "https://ru.investing.com/news/economy-news/article-3487478",
+          "time": "2026-11-30T10:10:09.000Z",
+          "source": "Investing.com"
         }
       ],
       "missing": [],
-      "checkedAt": "2026-11-29T13:52:42.669Z"
+      "checkedAt": "2026-11-30T16:24:09.251Z"
     }
   }
 }
