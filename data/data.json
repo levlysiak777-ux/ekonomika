@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T16:24:44.001Z",
+  "generatedAt": "2026-12-01T23:20:29.773Z",
   "items": {
     "nbpMeetings": {
       "dates": [
@@ -7,7 +7,7 @@
       ],
       "source": "nbp.pl",
       "url": "https://nbp.pl/polityka-pieniezna/rada-polityki-pienieznej/harmonogram-rpp/",
-      "checkedAt": "2026-11-30T16:24:07.707Z"
+      "checkedAt": "2026-12-01T23:20:06.670Z"
     },
     "nbpRate": {
       "value": 3.75,
@@ -15,7 +15,7 @@
       "prev": null,
       "source": "NBP",
       "url": "https://static.nbp.pl/dane/stopy/stopy_procentowe.xml",
-      "checkedAt": "2026-11-30T16:24:08.530Z"
+      "checkedAt": "2026-12-01T23:20:07.324Z"
     },
     "ecbMeetings": {
       "dates": [
@@ -39,16 +39,16 @@
       ],
       "source": "www.ecb.europa.eu",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-      "checkedAt": "2026-11-30T16:24:09.064Z"
+      "checkedAt": "2026-12-01T23:20:07.645Z"
     },
     "euInflation": {
-      "value": 4,
-      "period": "2026-10",
-      "prev": 3.8,
-      "preliminary": false,
+      "value": 3.7,
+      "period": "2026-11",
+      "prev": 4,
+      "preliminary": true,
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
-      "checkedAt": "2026-11-29T13:52:42.298Z"
+      "checkedAt": "2026-12-01T23:20:07.360Z"
     },
     "fedMeetings": {
       "dates": [
@@ -64,7 +64,7 @@
       ],
       "source": "www.federalreserve.gov",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "checkedAt": "2026-11-30T16:24:08.334Z"
+      "checkedAt": "2026-12-01T23:20:07.118Z"
     },
     "ecbRate": {
       "value": 2.5,
@@ -72,7 +72,7 @@
       "prev": 2.25,
       "source": "ECB",
       "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
-      "checkedAt": "2026-11-30T16:24:11.617Z"
+      "checkedAt": "2026-12-01T23:20:07.576Z"
     },
     "plInflation": {
       "value": 3.5,
@@ -80,7 +80,7 @@
       "prev": 4.1,
       "source": "GUS",
       "url": "https://api-dbw.stat.gov.pl/",
-      "checkedAt": "2026-11-30T16:24:43.998Z"
+      "checkedAt": "2026-12-01T23:20:29.765Z"
     },
     "usUnemployment": {
       "period": "2026-10",
@@ -88,7 +88,7 @@
       "prev": 4.2,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/UNRATE",
-      "checkedAt": "2026-11-30T16:24:08.583Z"
+      "checkedAt": "2026-12-01T23:20:08.416Z"
     },
     "fedRate": {
       "value": 4,
@@ -98,7 +98,7 @@
       "prevLow": 3.5,
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-      "checkedAt": "2026-11-30T16:24:08.606Z"
+      "checkedAt": "2026-12-01T23:20:07.114Z"
     },
     "usInflation": {
       "period": "2026-09",
@@ -106,7 +106,7 @@
       "prev": 3.4,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/CPIAUCNS",
-      "checkedAt": "2026-11-30T16:24:08.576Z"
+      "checkedAt": "2026-12-01T23:20:07.260Z"
     },
     "euReleases": {
       "events": [
@@ -128,7 +128,7 @@
       ],
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar",
-      "checkedAt": "2026-11-30T16:24:09.030Z"
+      "checkedAt": "2026-12-01T23:20:07.640Z"
     },
     "earnings": {
       "events": [
@@ -155,7 +155,7 @@
       ],
       "source": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/earnings",
-      "checkedAt": "2026-11-30T16:24:09.014Z"
+      "checkedAt": "2026-12-01T23:20:07.846Z"
     },
     "usReleases": {
       "events": [
@@ -172,41 +172,48 @@
       ],
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/releases/calendar",
-      "checkedAt": "2026-11-30T16:24:14.583Z"
+      "checkedAt": "2026-12-01T23:20:14.374Z"
     },
     "news": {
       "list": [
         {
-          "title": "ВВП Нигерии вырос максимально за 5 лет в III квартале 2026",
+          "title": "ЦБ Бразилии проведет аукционы долларового репо на $2 млрд",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-93CH-3488088",
-          "time": "2026-11-30T14:01:56.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-93CH-3490128",
+          "time": "2026-12-01T21:44:49.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "ВВП Индии во II квартале вырос на 7,9% на фоне роста промышленности",
+          "title": "Как санкции Евросоюза против России меняют янтарную отрасль Польши",
+          "text": "После запрета на импорт янтаря из России польские производители ищут новые источники сырья. DW выяснила, как санкции ЕС меняют рынок, можно ли установить происхождение янтаря и чем заменяют поставки из Калининграда.",
+          "url": "https://www.dw.com/ru/как-санкции-евросоюза-против-россии-меняют-янтарную-отрасль-польши/a-80109009?maca=rus-rss-ru-eco-6382-xml-mrss",
+          "time": "2026-12-01T17:25:00.000Z",
+          "source": "DW"
+        },
+        {
+          "title": "Аналитики повысили прогнозы инфляции и роста ВВП Мексики",
           "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3487531",
-          "time": "2026-11-30T11:05:11.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-93CH-3489782",
+          "time": "2026-12-01T15:51:04.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Инфляция в Италии в ноябре осталась на уровне 5,5%",
+          "title": "Активность в секторе производства США близка к максимуму",
           "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3487477",
-          "time": "2026-11-30T10:11:46.000Z",
+          "url": "https://ru.investing.com/news/economic-indicators/article-3489747",
+          "time": "2026-12-01T15:22:56.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "5 главных событий на рынках на этой неделе",
+          "title": "Инфляция в еврозоне замедлилась до 3,7% в ноябре",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3487478",
-          "time": "2026-11-30T10:10:09.000Z",
+          "url": "https://ru.investing.com/news/economic-indicators/article-3488962",
+          "time": "2026-12-01T10:27:25.000Z",
           "source": "Investing.com"
         }
       ],
       "missing": [],
-      "checkedAt": "2026-11-30T16:24:09.251Z"
+      "checkedAt": "2026-12-01T23:20:07.855Z"
     }
   }
 }
