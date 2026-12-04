@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T04:28:59.665Z",
+  "generatedAt": "2026-12-04T05:40:25.874Z",
   "items": {
     "nbpMeetings": {
       "dates": [
@@ -15,7 +15,7 @@
       "prev": null,
       "source": "NBP",
       "url": "https://static.nbp.pl/dane/stopy/stopy_procentowe.xml",
-      "checkedAt": "2026-12-03T04:28:29.931Z"
+      "checkedAt": "2026-12-04T05:39:23.347Z"
     },
     "ecbMeetings": {
       "dates": [
@@ -39,7 +39,7 @@
       ],
       "source": "www.ecb.europa.eu",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-      "checkedAt": "2026-12-03T04:28:30.653Z"
+      "checkedAt": "2026-12-04T05:39:23.475Z"
     },
     "euInflation": {
       "value": 3.7,
@@ -48,7 +48,7 @@
       "preliminary": true,
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
-      "checkedAt": "2026-12-03T04:28:30.122Z"
+      "checkedAt": "2026-12-04T05:39:23.329Z"
     },
     "fedMeetings": {
       "dates": [
@@ -64,7 +64,7 @@
       ],
       "source": "www.federalreserve.gov",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "checkedAt": "2026-12-03T04:28:29.805Z"
+      "checkedAt": "2026-12-04T05:39:23.079Z"
     },
     "ecbRate": {
       "value": 2.5,
@@ -72,7 +72,7 @@
       "prev": 2.25,
       "source": "ECB",
       "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
-      "checkedAt": "2026-12-03T04:28:33.743Z"
+      "checkedAt": "2026-12-04T05:39:33.160Z"
     },
     "plInflation": {
       "value": 3.5,
@@ -80,7 +80,7 @@
       "prev": 4.1,
       "source": "GUS",
       "url": "https://api-dbw.stat.gov.pl/",
-      "checkedAt": "2026-12-03T04:28:59.664Z"
+      "checkedAt": "2026-12-04T05:40:25.872Z"
     },
     "usUnemployment": {
       "period": "2026-10",
@@ -88,7 +88,7 @@
       "prev": 4.2,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/UNRATE",
-      "checkedAt": "2026-12-03T04:28:29.969Z"
+      "checkedAt": "2026-12-04T05:39:23.226Z"
     },
     "fedRate": {
       "value": 4,
@@ -98,7 +98,7 @@
       "prevLow": 3.5,
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-      "checkedAt": "2026-12-03T04:28:29.633Z"
+      "checkedAt": "2026-12-04T05:39:23.453Z"
     },
     "usInflation": {
       "period": "2026-09",
@@ -106,7 +106,7 @@
       "prev": 3.4,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/CPIAUCNS",
-      "checkedAt": "2026-12-03T04:28:29.784Z"
+      "checkedAt": "2026-12-04T05:39:23.391Z"
     },
     "euReleases": {
       "events": [
@@ -118,15 +118,10 @@
       ],
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar",
-      "checkedAt": "2026-12-03T04:28:30.603Z"
+      "checkedAt": "2026-12-04T05:39:23.457Z"
     },
     "earnings": {
       "events": [
-        {
-          "date": "2026-12-03",
-          "name": "Royal Bank Of Canada",
-          "when": "до открытия биржи в США"
-        },
         {
           "date": "2026-12-09",
           "name": "Broadcom",
@@ -150,7 +145,7 @@
       ],
       "source": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/earnings",
-      "checkedAt": "2026-12-03T04:28:30.783Z"
+      "checkedAt": "2026-12-04T05:39:23.538Z"
     },
     "usReleases": {
       "events": [
@@ -172,36 +167,36 @@
       ],
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/releases/calendar",
-      "checkedAt": "2026-12-03T04:28:37.616Z"
+      "checkedAt": "2026-12-04T05:39:31.086Z"
     },
     "news": {
       "list": [
         {
-          "title": "PMI сферы услуг Японии упал до 6-месячного минимума в ноябре",
+          "title": "ЦБ Индии повысил ставку сильнее ожиданий из-за инфляции",
           "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-3492077",
-          "time": "2026-12-03T02:43:31.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3493763",
+          "time": "2026-12-04T04:43:53.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Индекс услуг Китая RatingDog вырос, официальный PMI ушёл в минус",
+          "title": "Инфляция на Филиппинах в ноябре замедлилась сильнее прогноза",
           "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-3492064",
-          "time": "2026-12-03T02:08:36.000Z",
+          "url": "https://ru.investing.com/news/economic-indicators/article-3493750",
+          "time": "2026-12-04T03:53:24.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Атаки Ирана показали пределы контроля США над Ормузом",
+          "title": "Трамп заявил, что глава ФРС Уорш звонил ему перед заседанием",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3491825",
-          "time": "2026-12-02T20:56:17.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3493582",
+          "time": "2026-12-03T21:42:30.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Германия готовит военный космический пакет на €6,7 млрд",
+          "title": "Деловая активность в секторе услуг США ускорилась в ноябре",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-93CH-3491753",
-          "time": "2026-12-02T19:36:15.000Z",
+          "url": "https://ru.investing.com/news/economic-indicators/article-3493286",
+          "time": "2026-12-03T15:17:02.000Z",
           "source": "Investing.com"
         },
         {
@@ -213,7 +208,7 @@
         }
       ],
       "missing": [],
-      "checkedAt": "2026-12-03T04:28:30.929Z"
+      "checkedAt": "2026-12-04T05:39:23.780Z"
     }
   }
 }
