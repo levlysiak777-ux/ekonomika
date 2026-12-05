@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T05:40:25.874Z",
+  "generatedAt": "2026-12-05T13:56:15.947Z",
   "items": {
     "nbpMeetings": {
       "dates": [
@@ -15,7 +15,7 @@
       "prev": null,
       "source": "NBP",
       "url": "https://static.nbp.pl/dane/stopy/stopy_procentowe.xml",
-      "checkedAt": "2026-12-04T05:39:23.347Z"
+      "checkedAt": "2026-12-05T13:55:47.108Z"
     },
     "ecbMeetings": {
       "dates": [
@@ -39,7 +39,7 @@
       ],
       "source": "www.ecb.europa.eu",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-      "checkedAt": "2026-12-04T05:39:23.475Z"
+      "checkedAt": "2026-12-05T13:55:47.864Z"
     },
     "euInflation": {
       "value": 3.7,
@@ -48,7 +48,7 @@
       "preliminary": true,
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
-      "checkedAt": "2026-12-04T05:39:23.329Z"
+      "checkedAt": "2026-12-05T13:55:47.205Z"
     },
     "fedMeetings": {
       "dates": [
@@ -64,7 +64,7 @@
       ],
       "source": "www.federalreserve.gov",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "checkedAt": "2026-12-04T05:39:23.079Z"
+      "checkedAt": "2026-12-05T13:55:46.929Z"
     },
     "ecbRate": {
       "value": 2.5,
@@ -72,7 +72,7 @@
       "prev": 2.25,
       "source": "ECB",
       "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
-      "checkedAt": "2026-12-04T05:39:33.160Z"
+      "checkedAt": "2026-12-05T13:55:49.798Z"
     },
     "plInflation": {
       "value": 3.5,
@@ -80,15 +80,15 @@
       "prev": 4.1,
       "source": "GUS",
       "url": "https://api-dbw.stat.gov.pl/",
-      "checkedAt": "2026-12-04T05:40:25.872Z"
+      "checkedAt": "2026-12-05T13:56:15.945Z"
     },
     "usUnemployment": {
-      "period": "2026-10",
-      "value": 4.1,
-      "prev": 4.2,
+      "period": "2026-11",
+      "value": 4,
+      "prev": 4.1,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/UNRATE",
-      "checkedAt": "2026-12-04T05:39:23.226Z"
+      "checkedAt": "2026-12-05T13:55:46.939Z"
     },
     "fedRate": {
       "value": 4,
@@ -98,7 +98,7 @@
       "prevLow": 3.5,
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-      "checkedAt": "2026-12-04T05:39:23.453Z"
+      "checkedAt": "2026-12-05T13:55:46.423Z"
     },
     "usInflation": {
       "period": "2026-09",
@@ -106,7 +106,7 @@
       "prev": 3.4,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/CPIAUCNS",
-      "checkedAt": "2026-12-04T05:39:23.391Z"
+      "checkedAt": "2026-12-05T13:55:46.715Z"
     },
     "euReleases": {
       "events": [
@@ -118,7 +118,7 @@
       ],
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar",
-      "checkedAt": "2026-12-04T05:39:23.457Z"
+      "checkedAt": "2026-12-05T13:55:47.813Z"
     },
     "earnings": {
       "events": [
@@ -145,7 +145,7 @@
       ],
       "source": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/earnings",
-      "checkedAt": "2026-12-04T05:39:23.538Z"
+      "checkedAt": "2026-12-05T13:55:48.127Z"
     },
     "usReleases": {
       "events": [
@@ -158,57 +158,52 @@
           "date": "2026-12-10",
           "title": "Инфляция в США (CPI)",
           "hint": "Насколько подорожали товары и услуги. От этого зависят решения ФРС."
-        },
-        {
-          "date": "2026-12-04",
-          "title": "Рынок труда США",
-          "hint": "Безработица и сколько новых рабочих мест появилось за месяц."
         }
       ],
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/releases/calendar",
-      "checkedAt": "2026-12-04T05:39:31.086Z"
+      "checkedAt": "2026-12-05T13:55:53.948Z"
     },
     "news": {
       "list": [
         {
-          "title": "ЦБ Индии повысил ставку сильнее ожиданий из-за инфляции",
+          "title": "Китай и Франция договорились укрепить экономические связи",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3493763",
-          "time": "2026-12-04T04:43:53.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3495236",
+          "time": "2026-12-05T12:20:03.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Инфляция на Филиппинах в ноябре замедлилась сильнее прогноза",
+          "title": "Саудовская Аравия снизила цены на нефть для Азии",
           "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-3493750",
-          "time": "2026-12-04T03:53:24.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3495182",
+          "time": "2026-12-05T09:24:31.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Трамп заявил, что глава ФРС Уорш звонил ему перед заседанием",
-          "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3493582",
-          "time": "2026-12-03T21:42:30.000Z",
-          "source": "Investing.com"
-        },
-        {
-          "title": "Деловая активность в секторе услуг США ускорилась в ноябре",
-          "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-3493286",
-          "time": "2026-12-03T15:17:02.000Z",
-          "source": "Investing.com"
-        },
-        {
-          "title": "Путин: экономика РФ - третья в мире. В каком смысле?",
-          "text": "Лишь две крупные мировые экономики в последние годы росли быстрее российской, заявил президент Путин. С некоторыми оговорками это так, но есть нюансы.",
-          "url": "https://www.dw.com/ru/путин-экономика-рф-третья-в-мире-в-каком-смысле/a-80122593?maca=rus-rss-ru-eco-6382-xml-mrss",
-          "time": "2026-12-02T18:11:00.000Z",
+          "title": "Кристин Лагард уйдет из ЕЦБ и возглавит Всемирный экономический форум",
+          "text": "Кристин Лагард станет новым президентом Всемирного экономического форума. Ради работы в ВЭФ она досрочно покинет пост главы ЕЦБ, а смена руководства форума завершит переходный период после ухода Клауса Шваба.",
+          "url": "https://www.dw.com/ru/кристин-лагард-уйдет-из-ецб-и-возглавит-всемирный-экономический-форум/a-80147800?maca=rus-rss-ru-eco-6382-xml-mrss",
+          "time": "2026-12-05T06:44:00.000Z",
           "source": "DW"
+        },
+        {
+          "title": "Число рабочих мест в США в ноябре неожиданно снизилось",
+          "text": null,
+          "url": "https://ru.investing.com/news/economic-indicators/article-3494638",
+          "time": "2026-12-04T13:34:32.000Z",
+          "source": "Investing.com"
+        },
+        {
+          "title": "ВВП Ирландии вырос на 5,9% в III квартале 2026 года",
+          "text": null,
+          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3494337",
+          "time": "2026-12-04T11:37:38.000Z",
+          "source": "Investing.com"
         }
       ],
       "missing": [],
-      "checkedAt": "2026-12-04T05:39:23.780Z"
+      "checkedAt": "2026-12-05T13:55:48.544Z"
     }
   }
 }
