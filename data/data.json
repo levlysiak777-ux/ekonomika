@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T14:04:31.156Z",
+  "generatedAt": "2026-12-07T16:31:00.148Z",
   "items": {
     "nbpMeetings": {
       "dates": [
@@ -15,7 +15,7 @@
       "prev": null,
       "source": "NBP",
       "url": "https://static.nbp.pl/dane/stopy/stopy_procentowe.xml",
-      "checkedAt": "2026-12-06T14:04:09.494Z"
+      "checkedAt": "2026-12-07T16:30:36.572Z"
     },
     "ecbMeetings": {
       "dates": [
@@ -39,7 +39,7 @@
       ],
       "source": "www.ecb.europa.eu",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-      "checkedAt": "2026-12-06T14:04:09.940Z"
+      "checkedAt": "2026-12-07T16:30:36.939Z"
     },
     "euInflation": {
       "value": 3.7,
@@ -48,7 +48,7 @@
       "preliminary": true,
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
-      "checkedAt": "2026-12-06T14:04:09.108Z"
+      "checkedAt": "2026-12-07T16:30:36.163Z"
     },
     "fedMeetings": {
       "dates": [
@@ -64,7 +64,7 @@
       ],
       "source": "www.federalreserve.gov",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "checkedAt": "2026-12-06T14:04:09.401Z"
+      "checkedAt": "2026-12-07T16:30:36.420Z"
     },
     "ecbRate": {
       "value": 2.5,
@@ -80,7 +80,7 @@
       "prev": 4.1,
       "source": "GUS",
       "url": "https://api-dbw.stat.gov.pl/",
-      "checkedAt": "2026-12-06T14:04:31.151Z"
+      "checkedAt": "2026-12-07T16:31:00.147Z"
     },
     "usUnemployment": {
       "period": "2026-11",
@@ -88,7 +88,7 @@
       "prev": 4.1,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/UNRATE",
-      "checkedAt": "2026-12-06T14:04:09.616Z"
+      "checkedAt": "2026-12-07T16:30:36.620Z"
     },
     "fedRate": {
       "value": 4,
@@ -98,7 +98,7 @@
       "prevLow": 3.5,
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-      "checkedAt": "2026-12-06T14:04:09.172Z"
+      "checkedAt": "2026-12-07T16:30:35.951Z"
     },
     "usInflation": {
       "period": "2026-09",
@@ -106,7 +106,7 @@
       "prev": 3.4,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/CPIAUCNS",
-      "checkedAt": "2026-12-06T14:04:09.006Z"
+      "checkedAt": "2026-12-07T16:30:36.156Z"
     },
     "euReleases": {
       "events": [
@@ -118,7 +118,7 @@
       ],
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar",
-      "checkedAt": "2026-12-06T14:04:09.675Z"
+      "checkedAt": "2026-12-07T16:30:36.744Z"
     },
     "earnings": {
       "events": [
@@ -145,7 +145,7 @@
       ],
       "source": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/earnings",
-      "checkedAt": "2026-12-06T14:04:10.188Z"
+      "checkedAt": "2026-12-07T16:30:37.325Z"
     },
     "usReleases": {
       "events": [
@@ -162,34 +162,41 @@
       ],
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/releases/calendar",
-      "checkedAt": "2026-12-06T14:04:17.444Z"
+      "checkedAt": "2026-12-07T16:30:42.446Z"
     },
     "news": {
       "list": [
         {
-          "title": "В Китае более 60% проверенных ИИ-компаний нарушили правила данных",
+          "title": "Заказы в промышленности Германии упали на 3,1% в октябре",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3495375",
-          "time": "2026-12-06T09:42:12.000Z",
+          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3495599",
+          "time": "2026-12-07T07:51:32.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Хегсет призвал Японию увеличить военные расходы",
+          "title": "Розничные продажи в Сингапуре выросли на 1,5% в октябре",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3495347",
-          "time": "2026-12-06T04:20:41.000Z",
+          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3495502",
+          "time": "2026-12-07T05:49:50.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Кристин Лагард уйдет из ЕЦБ и возглавит Всемирный экономический форум",
-          "text": "Кристин Лагард станет новым президентом Всемирного экономического форума. Ради работы в ВЭФ она досрочно покинет пост главы ЕЦБ, а смена руководства форума завершит переходный период после ухода Клауса Шваба.",
-          "url": "https://www.dw.com/ru/кристин-лагард-уйдет-из-ецб-и-возглавит-всемирный-экономический-форум/a-80147800?maca=rus-rss-ru-eco-6382-xml-mrss",
-          "time": "2026-12-05T06:44:00.000Z",
-          "source": "DW"
+          "title": "Рейнолдс предупредил: тестирование ИИ грозит потерей доступа к моделям",
+          "text": null,
+          "url": "https://ru.investing.com/news/economy-news/article-93CH-3495501",
+          "time": "2026-12-07T05:48:59.000Z",
+          "source": "Investing.com"
+        },
+        {
+          "title": "РБА сохранит ставку в декабре на фоне замедления экономики",
+          "text": null,
+          "url": "https://ru.investing.com/news/economy-news/article-3495460",
+          "time": "2026-12-07T02:54:15.000Z",
+          "source": "Investing.com"
         }
       ],
       "missing": [],
-      "checkedAt": "2026-12-06T14:04:10.104Z"
+      "checkedAt": "2026-12-07T16:30:36.927Z"
     }
   }
 }
