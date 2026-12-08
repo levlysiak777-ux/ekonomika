@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:31:00.148Z",
+  "generatedAt": "2026-12-08T16:06:10.799Z",
   "items": {
     "nbpMeetings": {
       "dates": [
@@ -15,7 +15,7 @@
       "prev": null,
       "source": "NBP",
       "url": "https://static.nbp.pl/dane/stopy/stopy_procentowe.xml",
-      "checkedAt": "2026-12-07T16:30:36.572Z"
+      "checkedAt": "2026-12-08T16:05:49.018Z"
     },
     "ecbMeetings": {
       "dates": [
@@ -39,7 +39,7 @@
       ],
       "source": "www.ecb.europa.eu",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-      "checkedAt": "2026-12-07T16:30:36.939Z"
+      "checkedAt": "2026-12-08T16:05:48.590Z"
     },
     "euInflation": {
       "value": 3.7,
@@ -48,7 +48,7 @@
       "preliminary": true,
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
-      "checkedAt": "2026-12-07T16:30:36.163Z"
+      "checkedAt": "2026-12-08T16:05:49.164Z"
     },
     "fedMeetings": {
       "dates": [
@@ -64,7 +64,7 @@
       ],
       "source": "www.federalreserve.gov",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "checkedAt": "2026-12-07T16:30:36.420Z"
+      "checkedAt": "2026-12-08T16:05:48.081Z"
     },
     "ecbRate": {
       "value": 2.5,
@@ -80,7 +80,7 @@
       "prev": 4.1,
       "source": "GUS",
       "url": "https://api-dbw.stat.gov.pl/",
-      "checkedAt": "2026-12-07T16:31:00.147Z"
+      "checkedAt": "2026-12-08T16:06:10.798Z"
     },
     "usUnemployment": {
       "period": "2026-11",
@@ -88,7 +88,7 @@
       "prev": 4.1,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/UNRATE",
-      "checkedAt": "2026-12-07T16:30:36.620Z"
+      "checkedAt": "2026-12-08T16:05:48.232Z"
     },
     "fedRate": {
       "value": 4,
@@ -98,7 +98,7 @@
       "prevLow": 3.5,
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-      "checkedAt": "2026-12-07T16:30:35.951Z"
+      "checkedAt": "2026-12-08T16:05:47.682Z"
     },
     "usInflation": {
       "period": "2026-09",
@@ -106,7 +106,7 @@
       "prev": 3.4,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/CPIAUCNS",
-      "checkedAt": "2026-12-07T16:30:36.156Z"
+      "checkedAt": "2026-12-08T16:05:47.903Z"
     },
     "euReleases": {
       "events": [
@@ -118,7 +118,7 @@
       ],
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar",
-      "checkedAt": "2026-12-07T16:30:36.744Z"
+      "checkedAt": "2026-12-08T16:05:48.509Z"
     },
     "earnings": {
       "events": [
@@ -145,7 +145,7 @@
       ],
       "source": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/earnings",
-      "checkedAt": "2026-12-07T16:30:37.325Z"
+      "checkedAt": "2026-12-08T16:05:49.977Z"
     },
     "usReleases": {
       "events": [
@@ -162,41 +162,41 @@
       ],
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/releases/calendar",
-      "checkedAt": "2026-12-07T16:30:42.446Z"
+      "checkedAt": "2026-12-08T16:05:56.496Z"
     },
     "news": {
       "list": [
         {
-          "title": "Заказы в промышленности Германии упали на 3,1% в октябре",
+          "title": "Словакия планирует нарастить госдолг до €13 млрд в 2027 году",
           "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3495599",
-          "time": "2026-12-07T07:51:32.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-93CH-3497964",
+          "time": "2026-12-08T14:31:14.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Розничные продажи в Сингапуре выросли на 1,5% в октябре",
+          "title": "Торговый профицит Канады сократился из-за экспорта самолётов и золота",
           "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3495502",
-          "time": "2026-12-07T05:49:50.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3497902",
+          "time": "2026-12-08T14:02:10.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Рейнолдс предупредил: тестирование ИИ грозит потерей доступа к моделям",
+          "title": "Продуктовая инфляция в Британии выросла до 3,2% перед Рождеством",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-93CH-3495501",
-          "time": "2026-12-07T05:48:59.000Z",
+          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3497259",
+          "time": "2026-12-08T09:20:51.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "РБА сохранит ставку в декабре на фоне замедления экономики",
+          "title": "Выпуск продукции в Германии упал на 2,8% в октябре из-за авто",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3495460",
-          "time": "2026-12-07T02:54:15.000Z",
+          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3497099",
+          "time": "2026-12-08T07:20:12.000Z",
           "source": "Investing.com"
         }
       ],
       "missing": [],
-      "checkedAt": "2026-12-07T16:30:36.927Z"
+      "checkedAt": "2026-12-08T16:05:48.891Z"
     }
   }
 }
