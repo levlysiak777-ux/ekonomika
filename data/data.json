@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:35:28.949Z",
+  "generatedAt": "2026-12-10T20:26:49.327Z",
   "items": {
     "nbpMeetings": {
       "dates": [
@@ -15,7 +15,7 @@
       "prev": null,
       "source": "NBP",
       "url": "https://static.nbp.pl/dane/stopy/stopy_procentowe.xml",
-      "checkedAt": "2026-12-09T18:35:07.557Z"
+      "checkedAt": "2026-12-10T20:26:20.760Z"
     },
     "ecbMeetings": {
       "dates": [
@@ -39,7 +39,7 @@
       ],
       "source": "www.ecb.europa.eu",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-      "checkedAt": "2026-12-09T18:35:07.971Z"
+      "checkedAt": "2026-12-10T20:26:21.368Z"
     },
     "euInflation": {
       "value": 3.7,
@@ -48,11 +48,10 @@
       "preliminary": true,
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
-      "checkedAt": "2026-12-09T18:35:07.558Z"
+      "checkedAt": "2026-12-10T20:26:21.090Z"
     },
     "fedMeetings": {
       "dates": [
-        "2026-12-09",
         "2027-01-27",
         "2027-03-17",
         "2027-04-28",
@@ -64,7 +63,7 @@
       ],
       "source": "www.federalreserve.gov",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "checkedAt": "2026-12-09T18:35:07.478Z"
+      "checkedAt": "2026-12-10T20:26:20.644Z"
     },
     "ecbRate": {
       "value": 2.5,
@@ -72,7 +71,7 @@
       "prev": 2.25,
       "source": "ECB",
       "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
-      "checkedAt": "2026-12-09T18:35:08.748Z"
+      "checkedAt": "2026-12-10T20:26:21.456Z"
     },
     "plInflation": {
       "value": 3.5,
@@ -80,7 +79,7 @@
       "prev": 4.1,
       "source": "GUS",
       "url": "https://api-dbw.stat.gov.pl/",
-      "checkedAt": "2026-12-09T18:35:28.948Z"
+      "checkedAt": "2026-12-10T20:26:49.326Z"
     },
     "usUnemployment": {
       "period": "2026-11",
@@ -88,7 +87,7 @@
       "prev": 4.1,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/UNRATE",
-      "checkedAt": "2026-12-09T18:35:07.897Z"
+      "checkedAt": "2026-12-10T20:26:20.787Z"
     },
     "fedRate": {
       "value": 4,
@@ -98,15 +97,15 @@
       "prevLow": 3.5,
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-      "checkedAt": "2026-12-09T18:35:07.407Z"
+      "checkedAt": "2026-12-10T20:26:20.569Z"
     },
     "usInflation": {
-      "period": "2026-09",
+      "period": "2026-11",
       "value": 3.7,
-      "prev": 3.4,
+      "prev": null,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/CPIAUCNS",
-      "checkedAt": "2026-12-09T18:35:07.801Z"
+      "checkedAt": "2026-12-10T20:26:20.587Z"
     },
     "euReleases": {
       "events": [
@@ -118,15 +117,10 @@
       ],
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar",
-      "checkedAt": "2026-12-09T18:35:07.935Z"
+      "checkedAt": "2026-12-10T20:26:21.319Z"
     },
     "earnings": {
       "events": [
-        {
-          "date": "2026-12-09",
-          "name": "Broadcom",
-          "when": "после закрытия биржи в США"
-        },
         {
           "date": "2026-12-10",
           "name": "Costco Wholesale",
@@ -145,7 +139,7 @@
       ],
       "source": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/earnings",
-      "checkedAt": "2026-12-09T18:35:08.080Z"
+      "checkedAt": "2026-12-10T20:26:21.526Z"
     },
     "usReleases": {
       "events": [
@@ -172,41 +166,41 @@
       ],
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/releases/calendar",
-      "checkedAt": "2026-12-09T18:35:16.441Z"
+      "checkedAt": "2026-12-10T20:26:29.063Z"
     },
     "news": {
       "list": [
         {
-          "title": "Ипотека дорожает до 7,35%: заемщики переходят на плавающие ставки",
+          "title": "KKR представил прогноз на 2027 год: ставка на денежный поток",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3499734",
-          "time": "2026-12-09T16:45:28.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3501436",
+          "time": "2026-12-10T15:40:17.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Citadel Securities предупреждает о росте кредитных спредов в 2027 году",
+          "title": "Трамп продлит торговое перемирие с Китаем и ждёт закупок сои",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3499721",
-          "time": "2026-12-09T16:34:32.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3501326",
+          "time": "2026-12-10T14:37:57.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Рост ВВП Бельгии замедлится до 0,2% в IV квартале — Нацбанк",
+          "title": "Потребительские цены в США снизились на 0,1% в ноябре",
           "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3498996",
-          "time": "2026-12-09T10:09:12.000Z",
+          "url": "https://ru.investing.com/news/economic-indicators/article-3501155",
+          "time": "2026-12-10T13:35:40.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Инфляция в Греции снизилась до 4,4% в ноябре по методике ЕС",
+          "title": "Инфляция в Египте выросла до 14,3% в ноябре",
           "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3498994",
-          "time": "2026-12-09T10:07:58.000Z",
+          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3500800",
+          "time": "2026-12-10T11:45:14.000Z",
           "source": "Investing.com"
         }
       ],
       "missing": [],
-      "checkedAt": "2026-12-09T18:35:08.242Z"
+      "checkedAt": "2026-12-10T20:26:21.528Z"
     }
   }
 }
