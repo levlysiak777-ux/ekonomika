@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T20:26:49.327Z",
+  "generatedAt": "2026-12-11T21:36:42.518Z",
   "items": {
     "nbpMeetings": {
       "dates": [
@@ -15,7 +15,7 @@
       "prev": null,
       "source": "NBP",
       "url": "https://static.nbp.pl/dane/stopy/stopy_procentowe.xml",
-      "checkedAt": "2026-12-10T20:26:20.760Z"
+      "checkedAt": "2026-12-11T21:34:23.935Z"
     },
     "ecbMeetings": {
       "dates": [
@@ -39,7 +39,7 @@
       ],
       "source": "www.ecb.europa.eu",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-      "checkedAt": "2026-12-10T20:26:21.368Z"
+      "checkedAt": "2026-12-11T21:34:24.968Z"
     },
     "euInflation": {
       "value": 3.7,
@@ -48,7 +48,7 @@
       "preliminary": true,
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
-      "checkedAt": "2026-12-10T20:26:21.090Z"
+      "checkedAt": "2026-12-11T21:34:25.486Z"
     },
     "fedMeetings": {
       "dates": [
@@ -63,7 +63,7 @@
       ],
       "source": "www.federalreserve.gov",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "checkedAt": "2026-12-10T20:26:20.644Z"
+      "checkedAt": "2026-12-11T21:34:24.536Z"
     },
     "ecbRate": {
       "value": 2.5,
@@ -71,7 +71,7 @@
       "prev": 2.25,
       "source": "ECB",
       "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
-      "checkedAt": "2026-12-10T20:26:21.456Z"
+      "checkedAt": "2026-12-11T21:34:25.514Z"
     },
     "plInflation": {
       "value": 3.5,
@@ -79,7 +79,7 @@
       "prev": 4.1,
       "source": "GUS",
       "url": "https://api-dbw.stat.gov.pl/",
-      "checkedAt": "2026-12-10T20:26:49.326Z"
+      "checkedAt": "2026-12-11T21:34:48.151Z"
     },
     "usUnemployment": {
       "period": "2026-11",
@@ -87,17 +87,17 @@
       "prev": 4.1,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/UNRATE",
-      "checkedAt": "2026-12-10T20:26:20.787Z"
+      "checkedAt": "2026-12-11T21:34:24.640Z"
     },
     "fedRate": {
-      "value": 4,
-      "low": 3.75,
-      "since": "2026-09-17",
-      "prev": 3.75,
-      "prevLow": 3.5,
+      "value": 4.25,
+      "low": 4,
+      "since": "2026-12-10",
+      "prev": 4,
+      "prevLow": 3.75,
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-      "checkedAt": "2026-12-10T20:26:20.569Z"
+      "checkedAt": "2026-12-11T21:34:23.878Z"
     },
     "usInflation": {
       "period": "2026-11",
@@ -105,7 +105,7 @@
       "prev": null,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/CPIAUCNS",
-      "checkedAt": "2026-12-10T20:26:20.587Z"
+      "checkedAt": "2026-12-11T21:34:23.724Z"
     },
     "euReleases": {
       "events": [
@@ -117,15 +117,10 @@
       ],
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar",
-      "checkedAt": "2026-12-10T20:26:21.319Z"
+      "checkedAt": "2026-12-11T21:34:25.511Z"
     },
     "earnings": {
       "events": [
-        {
-          "date": "2026-12-10",
-          "name": "Costco Wholesale",
-          "when": "после закрытия биржи в США"
-        },
         {
           "date": "2026-12-14",
           "name": "Oracle",
@@ -139,7 +134,7 @@
       ],
       "source": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/earnings",
-      "checkedAt": "2026-12-10T20:26:21.526Z"
+      "checkedAt": "2026-12-11T21:36:42.517Z"
     },
     "usReleases": {
       "events": [
@@ -157,50 +152,45 @@
           "date": "2026-12-16",
           "title": "Розничные продажи в США",
           "hint": "Сколько люди потратили в магазинах за месяц."
-        },
-        {
-          "date": "2026-12-10",
-          "title": "Инфляция в США (CPI)",
-          "hint": "Насколько подорожали товары и услуги. От этого зависят решения ФРС."
         }
       ],
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/releases/calendar",
-      "checkedAt": "2026-12-10T20:26:29.063Z"
+      "checkedAt": "2026-12-11T21:34:32.221Z"
     },
     "news": {
       "list": [
         {
-          "title": "KKR представил прогноз на 2027 год: ставка на денежный поток",
+          "title": "Кук (ФРС): финансовая система устойчива на фоне волатильности",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3501436",
-          "time": "2026-12-10T15:40:17.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3502977",
+          "time": "2026-12-11T19:26:05.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Трамп продлит торговое перемирие с Китаем и ждёт закупок сои",
+          "title": "Макрон: бюджет ЕС должен быть согласован до марта",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3501326",
-          "time": "2026-12-10T14:37:57.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-93CH-3502957",
+          "time": "2026-12-11T18:14:46.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Потребительские цены в США снизились на 0,1% в ноябре",
+          "title": "Инфляция IPCA в Бразилии выросла на 0,36% в ноябре, выше прогнозов",
           "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-3501155",
-          "time": "2026-12-10T13:35:40.000Z",
+          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3502570",
+          "time": "2026-12-11T12:42:32.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Инфляция в Египте выросла до 14,3% в ноябре",
+          "title": "Экономическая активность Бразилии в октябре выросла на 0,1%",
           "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3500800",
-          "time": "2026-12-10T11:45:14.000Z",
+          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3502569",
+          "time": "2026-12-11T12:40:53.000Z",
           "source": "Investing.com"
         }
       ],
       "missing": [],
-      "checkedAt": "2026-12-10T20:26:21.528Z"
+      "checkedAt": "2026-12-11T21:34:27.893Z"
     }
   }
 }
