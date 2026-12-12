@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:36:42.518Z",
+  "generatedAt": "2026-12-12T20:19:26.934Z",
   "items": {
     "nbpMeetings": {
       "dates": [
@@ -15,7 +15,7 @@
       "prev": null,
       "source": "NBP",
       "url": "https://static.nbp.pl/dane/stopy/stopy_procentowe.xml",
-      "checkedAt": "2026-12-11T21:34:23.935Z"
+      "checkedAt": "2026-12-12T20:17:12.402Z"
     },
     "ecbMeetings": {
       "dates": [
@@ -39,7 +39,7 @@
       ],
       "source": "www.ecb.europa.eu",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-      "checkedAt": "2026-12-11T21:34:24.968Z"
+      "checkedAt": "2026-12-12T20:17:12.926Z"
     },
     "euInflation": {
       "value": 3.7,
@@ -48,7 +48,7 @@
       "preliminary": true,
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
-      "checkedAt": "2026-12-11T21:34:25.486Z"
+      "checkedAt": "2026-12-12T20:17:12.568Z"
     },
     "fedMeetings": {
       "dates": [
@@ -63,7 +63,7 @@
       ],
       "source": "www.federalreserve.gov",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "checkedAt": "2026-12-11T21:34:24.536Z"
+      "checkedAt": "2026-12-12T20:17:12.429Z"
     },
     "ecbRate": {
       "value": 2.5,
@@ -71,7 +71,7 @@
       "prev": 2.25,
       "source": "ECB",
       "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
-      "checkedAt": "2026-12-11T21:34:25.514Z"
+      "checkedAt": "2026-12-12T20:17:14.077Z"
     },
     "plInflation": {
       "value": 3.5,
@@ -79,7 +79,7 @@
       "prev": 4.1,
       "source": "GUS",
       "url": "https://api-dbw.stat.gov.pl/",
-      "checkedAt": "2026-12-11T21:34:48.151Z"
+      "checkedAt": "2026-12-12T20:17:33.921Z"
     },
     "usUnemployment": {
       "period": "2026-11",
@@ -87,7 +87,7 @@
       "prev": 4.1,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/UNRATE",
-      "checkedAt": "2026-12-11T21:34:24.640Z"
+      "checkedAt": "2026-12-12T20:17:12.600Z"
     },
     "fedRate": {
       "value": 4.25,
@@ -97,7 +97,7 @@
       "prevLow": 3.75,
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-      "checkedAt": "2026-12-11T21:34:23.878Z"
+      "checkedAt": "2026-12-12T20:17:12.095Z"
     },
     "usInflation": {
       "period": "2026-11",
@@ -105,7 +105,7 @@
       "prev": null,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/CPIAUCNS",
-      "checkedAt": "2026-12-11T21:34:23.724Z"
+      "checkedAt": "2026-12-12T20:17:12.265Z"
     },
     "euReleases": {
       "events": [
@@ -117,7 +117,7 @@
       ],
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar",
-      "checkedAt": "2026-12-11T21:34:25.511Z"
+      "checkedAt": "2026-12-12T20:17:12.929Z"
     },
     "earnings": {
       "events": [
@@ -134,7 +134,7 @@
       ],
       "source": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/earnings",
-      "checkedAt": "2026-12-11T21:36:42.517Z"
+      "checkedAt": "2026-12-12T20:19:26.933Z"
     },
     "usReleases": {
       "events": [
@@ -156,22 +156,22 @@
       ],
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/releases/calendar",
-      "checkedAt": "2026-12-11T21:34:32.221Z"
+      "checkedAt": "2026-12-12T20:17:19.531Z"
     },
     "news": {
       "list": [
         {
-          "title": "Кук (ФРС): финансовая система устойчива на фоне волатильности",
+          "title": "Трамп и Си Цзиньпин проведут ужин после саммита G20",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3502977",
-          "time": "2026-12-11T19:26:05.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3503270",
+          "time": "2026-12-12T16:07:46.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Макрон: бюджет ЕС должен быть согласован до марта",
+          "title": "Премьер Бельгии Де Вевер подал в отставку из-за срыва бюджета",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-93CH-3502957",
-          "time": "2026-12-11T18:14:46.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3503259",
+          "time": "2026-12-12T14:48:55.000Z",
           "source": "Investing.com"
         },
         {
@@ -190,7 +190,7 @@
         }
       ],
       "missing": [],
-      "checkedAt": "2026-12-11T21:34:27.893Z"
+      "checkedAt": "2026-12-12T20:17:13.389Z"
     }
   }
 }
