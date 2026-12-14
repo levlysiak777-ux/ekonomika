@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:40:18.139Z",
+  "generatedAt": "2026-12-14T21:51:46.067Z",
   "items": {
     "nbpMeetings": {
       "dates": [
@@ -15,7 +15,7 @@
       "prev": null,
       "source": "NBP",
       "url": "https://static.nbp.pl/dane/stopy/stopy_procentowe.xml",
-      "checkedAt": "2026-12-13T19:38:04.449Z"
+      "checkedAt": "2026-12-14T21:51:04.542Z"
     },
     "ecbMeetings": {
       "dates": [
@@ -39,7 +39,7 @@
       ],
       "source": "www.ecb.europa.eu",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-      "checkedAt": "2026-12-13T19:38:04.857Z"
+      "checkedAt": "2026-12-14T21:51:04.784Z"
     },
     "euInflation": {
       "value": 3.7,
@@ -48,7 +48,7 @@
       "preliminary": true,
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
-      "checkedAt": "2026-12-13T19:38:04.462Z"
+      "checkedAt": "2026-12-14T21:51:03.950Z"
     },
     "fedMeetings": {
       "dates": [
@@ -63,7 +63,7 @@
       ],
       "source": "www.federalreserve.gov",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "checkedAt": "2026-12-13T19:38:04.272Z"
+      "checkedAt": "2026-12-14T21:51:04.185Z"
     },
     "ecbRate": {
       "value": 2.5,
@@ -71,7 +71,7 @@
       "prev": 2.25,
       "source": "ECB",
       "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
-      "checkedAt": "2026-12-13T19:38:05.517Z"
+      "checkedAt": "2026-12-14T21:51:03.909Z"
     },
     "plInflation": {
       "value": 3.5,
@@ -79,7 +79,7 @@
       "prev": 4.1,
       "source": "GUS",
       "url": "https://api-dbw.stat.gov.pl/",
-      "checkedAt": "2026-12-13T19:38:27.748Z"
+      "checkedAt": "2026-12-14T21:51:46.065Z"
     },
     "usUnemployment": {
       "period": "2026-11",
@@ -87,7 +87,7 @@
       "prev": 4.1,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/UNRATE",
-      "checkedAt": "2026-12-13T19:38:04.405Z"
+      "checkedAt": "2026-12-14T21:51:04.380Z"
     },
     "fedRate": {
       "value": 4.25,
@@ -97,7 +97,7 @@
       "prevLow": 3.75,
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-      "checkedAt": "2026-12-13T19:38:04.186Z"
+      "checkedAt": "2026-12-14T21:51:03.462Z"
     },
     "usInflation": {
       "period": "2026-11",
@@ -105,7 +105,7 @@
       "prev": null,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/CPIAUCNS",
-      "checkedAt": "2026-12-13T19:38:04.225Z"
+      "checkedAt": "2026-12-14T21:51:03.850Z"
     },
     "euReleases": {
       "events": [
@@ -117,7 +117,7 @@
       ],
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar",
-      "checkedAt": "2026-12-13T19:38:04.820Z"
+      "checkedAt": "2026-12-14T21:51:04.750Z"
     },
     "earnings": {
       "events": [
@@ -134,7 +134,7 @@
       ],
       "source": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/earnings",
-      "checkedAt": "2026-12-13T19:40:18.138Z"
+      "checkedAt": "2026-12-14T21:51:04.870Z"
     },
     "usReleases": {
       "events": [
@@ -156,27 +156,48 @@
       ],
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/releases/calendar",
-      "checkedAt": "2026-12-13T19:38:11.028Z"
+      "checkedAt": "2026-12-14T21:51:10.719Z"
     },
     "news": {
       "list": [
         {
-          "title": "Вьетнам отменит пошлины на промтовары из США по сделке",
+          "title": "Единый оборонный рынок Евросоюза. Возможен ли он?",
+          "text": "ЕС стремится к созданию единого оборонного рынка, реагируя на вызовы, связанные с войной России против Украины. Но процесс буксует. Почему Европе сложно договориться? DW пообщалась с экспертами.",
+          "url": "https://www.dw.com/ru/единый-оборонный-рынок-евросоюза-возможен-ли-он/a-80214191?maca=rus-rss-ru-eco-6382-xml-mrss",
+          "time": "2026-12-14T15:14:00.000Z",
+          "source": "DW"
+        },
+        {
+          "title": "Акции SpaceX переданы на 2 млн счетов Trump Accounts",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3503370",
-          "time": "2026-12-13T15:30:08.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3504348",
+          "time": "2026-12-14T14:15:53.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Кризис энергорынка Европы усиливает страхи перед зимой",
+          "title": "Инфляция в Канаде замедлилась до 2,4% из-за падения цен на бензин",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3503340",
-          "time": "2026-12-13T09:19:08.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3504319",
+          "time": "2026-12-14T13:52:12.000Z",
+          "source": "Investing.com"
+        },
+        {
+          "title": "ВВП Молдовы вырос на 2,6% в третьем квартале 2026 года",
+          "text": null,
+          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3503963",
+          "time": "2026-12-14T11:24:09.000Z",
+          "source": "Investing.com"
+        },
+        {
+          "title": "Розничная инфляция в Индии в ноябре достигла 6,17%, выше лимита ЦБ",
+          "text": null,
+          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3503958",
+          "time": "2026-12-14T11:22:39.000Z",
           "source": "Investing.com"
         }
       ],
       "missing": [],
-      "checkedAt": "2026-12-13T19:38:04.951Z"
+      "checkedAt": "2026-12-14T21:51:05.077Z"
     }
   }
 }
