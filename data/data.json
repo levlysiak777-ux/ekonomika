@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T21:51:46.067Z",
+  "generatedAt": "2026-12-16T00:51:14.448Z",
   "items": {
     "nbpMeetings": {
       "dates": [
@@ -15,7 +15,7 @@
       "prev": null,
       "source": "NBP",
       "url": "https://static.nbp.pl/dane/stopy/stopy_procentowe.xml",
-      "checkedAt": "2026-12-14T21:51:04.542Z"
+      "checkedAt": "2026-12-16T00:50:44.827Z"
     },
     "ecbMeetings": {
       "dates": [
@@ -39,7 +39,7 @@
       ],
       "source": "www.ecb.europa.eu",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-      "checkedAt": "2026-12-14T21:51:04.784Z"
+      "checkedAt": "2026-12-16T00:50:44.977Z"
     },
     "euInflation": {
       "value": 3.7,
@@ -48,7 +48,7 @@
       "preliminary": true,
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
-      "checkedAt": "2026-12-14T21:51:03.950Z"
+      "checkedAt": "2026-12-16T00:50:44.796Z"
     },
     "fedMeetings": {
       "dates": [
@@ -63,7 +63,7 @@
       ],
       "source": "www.federalreserve.gov",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "checkedAt": "2026-12-14T21:51:04.185Z"
+      "checkedAt": "2026-12-16T00:50:44.599Z"
     },
     "ecbRate": {
       "value": 2.5,
@@ -71,15 +71,15 @@
       "prev": 2.25,
       "source": "ECB",
       "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
-      "checkedAt": "2026-12-14T21:51:03.909Z"
+      "checkedAt": "2026-12-16T00:50:45.919Z"
     },
     "plInflation": {
-      "value": 3.5,
-      "period": "2026-10",
-      "prev": 4.1,
+      "value": 3.1,
+      "period": "2026-11",
+      "prev": 3.5,
       "source": "GUS",
       "url": "https://api-dbw.stat.gov.pl/",
-      "checkedAt": "2026-12-14T21:51:46.065Z"
+      "checkedAt": "2026-12-16T00:51:14.447Z"
     },
     "usUnemployment": {
       "period": "2026-11",
@@ -87,7 +87,7 @@
       "prev": 4.1,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/UNRATE",
-      "checkedAt": "2026-12-14T21:51:04.380Z"
+      "checkedAt": "2026-12-16T00:50:44.693Z"
     },
     "fedRate": {
       "value": 4.25,
@@ -97,7 +97,7 @@
       "prevLow": 3.75,
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-      "checkedAt": "2026-12-14T21:51:03.462Z"
+      "checkedAt": "2026-12-16T00:50:44.449Z"
     },
     "usInflation": {
       "period": "2026-11",
@@ -105,7 +105,7 @@
       "prev": null,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/CPIAUCNS",
-      "checkedAt": "2026-12-14T21:51:03.850Z"
+      "checkedAt": "2026-12-16T00:50:44.588Z"
     },
     "euReleases": {
       "events": [
@@ -117,15 +117,10 @@
       ],
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar",
-      "checkedAt": "2026-12-14T21:51:04.750Z"
+      "checkedAt": "2026-12-16T00:50:44.891Z"
     },
     "earnings": {
       "events": [
-        {
-          "date": "2026-12-14",
-          "name": "Oracle",
-          "when": "после закрытия биржи в США"
-        },
         {
           "date": "2026-12-17",
           "name": "Micron Technology",
@@ -134,7 +129,7 @@
       ],
       "source": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/earnings",
-      "checkedAt": "2026-12-14T21:51:04.870Z"
+      "checkedAt": "2026-12-16T00:50:45.130Z"
     },
     "usReleases": {
       "events": [
@@ -156,48 +151,48 @@
       ],
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/releases/calendar",
-      "checkedAt": "2026-12-14T21:51:10.719Z"
+      "checkedAt": "2026-12-16T00:50:50.503Z"
     },
     "news": {
       "list": [
         {
-          "title": "Единый оборонный рынок Евросоюза. Возможен ли он?",
-          "text": "ЕС стремится к созданию единого оборонного рынка, реагируя на вызовы, связанные с войной России против Украины. Но процесс буксует. Почему Европе сложно договориться? DW пообщалась с экспертами.",
-          "url": "https://www.dw.com/ru/единый-оборонный-рынок-евросоюза-возможен-ли-он/a-80214191?maca=rus-rss-ru-eco-6382-xml-mrss",
-          "time": "2026-12-14T15:14:00.000Z",
+          "title": "Дефицит торгового баланса Японии в ноябре оказался больше прогноза",
+          "text": null,
+          "url": "https://ru.investing.com/news/economic-indicators/article-3506214",
+          "time": "2026-12-16T00:11:59.000Z",
+          "source": "Investing.com"
+        },
+        {
+          "title": "Маклем предупредил о рисках ИИ-кредитования и кибератак",
+          "text": null,
+          "url": "https://ru.investing.com/news/economy-news/article-3506055",
+          "time": "2026-12-15T21:00:09.000Z",
+          "source": "Investing.com"
+        },
+        {
+          "title": "Инфляция в Аргентине упала до минимума при Милей",
+          "text": null,
+          "url": "https://ru.investing.com/news/economy-news/article-3506019",
+          "time": "2026-12-15T19:24:00.000Z",
+          "source": "Investing.com"
+        },
+        {
+          "title": "Цены производителей в США упали в ноябре на 0,1%",
+          "text": null,
+          "url": "https://ru.investing.com/news/economic-indicators/article-3505604",
+          "time": "2026-12-15T13:36:07.000Z",
+          "source": "Investing.com"
+        },
+        {
+          "title": "В 2026 году бюджет РФ вытянула дорогая нефть. Что будет в 2027-м?",
+          "text": "Война на Ближнем Востоке стала неожиданным подарком для российского бюджета, который с каждым годом становится все труднее сводить. Но положительный эффект затухает.",
+          "url": "https://www.dw.com/ru/в-2026-году-бюджет-рф-вытянула-дорогая-нефть-что-будет-в-2027-м/a-80222511?maca=rus-rss-ru-eco-6382-xml-mrss",
+          "time": "2026-12-15T04:05:00.000Z",
           "source": "DW"
-        },
-        {
-          "title": "Акции SpaceX переданы на 2 млн счетов Trump Accounts",
-          "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3504348",
-          "time": "2026-12-14T14:15:53.000Z",
-          "source": "Investing.com"
-        },
-        {
-          "title": "Инфляция в Канаде замедлилась до 2,4% из-за падения цен на бензин",
-          "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3504319",
-          "time": "2026-12-14T13:52:12.000Z",
-          "source": "Investing.com"
-        },
-        {
-          "title": "ВВП Молдовы вырос на 2,6% в третьем квартале 2026 года",
-          "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3503963",
-          "time": "2026-12-14T11:24:09.000Z",
-          "source": "Investing.com"
-        },
-        {
-          "title": "Розничная инфляция в Индии в ноябре достигла 6,17%, выше лимита ЦБ",
-          "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3503958",
-          "time": "2026-12-14T11:22:39.000Z",
-          "source": "Investing.com"
         }
       ],
       "missing": [],
-      "checkedAt": "2026-12-14T21:51:05.077Z"
+      "checkedAt": "2026-12-16T00:50:45.782Z"
     }
   }
 }
