@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:43:07.078Z",
+  "generatedAt": "2026-12-17T11:21:02.738Z",
   "items": {
     "nbpMeetings": {
       "dates": [
@@ -15,7 +15,7 @@
       "prev": null,
       "source": "NBP",
       "url": "https://static.nbp.pl/dane/stopy/stopy_procentowe.xml",
-      "checkedAt": "2026-12-16T15:42:31.934Z"
+      "checkedAt": "2026-12-17T11:20:38.258Z"
     },
     "ecbMeetings": {
       "dates": [
@@ -39,16 +39,16 @@
       ],
       "source": "www.ecb.europa.eu",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-      "checkedAt": "2026-12-16T15:42:32.634Z"
+      "checkedAt": "2026-12-17T11:20:38.844Z"
     },
     "euInflation": {
       "value": 3.7,
       "period": "2026-11",
       "prev": 4,
-      "preliminary": true,
+      "preliminary": false,
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
-      "checkedAt": "2026-12-16T15:42:32.499Z"
+      "checkedAt": "2026-12-17T11:20:38.550Z"
     },
     "fedMeetings": {
       "dates": [
@@ -63,7 +63,7 @@
       ],
       "source": "www.federalreserve.gov",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "checkedAt": "2026-12-16T15:42:31.894Z"
+      "checkedAt": "2026-12-17T11:20:38.283Z"
     },
     "ecbRate": {
       "value": 2.5,
@@ -71,7 +71,7 @@
       "prev": 2.25,
       "source": "ECB",
       "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
-      "checkedAt": "2026-12-16T15:42:38.609Z"
+      "checkedAt": "2026-12-17T11:20:52.052Z"
     },
     "plInflation": {
       "value": 3.1,
@@ -79,7 +79,7 @@
       "prev": 3.5,
       "source": "GUS",
       "url": "https://api-dbw.stat.gov.pl/",
-      "checkedAt": "2026-12-16T15:43:07.077Z"
+      "checkedAt": "2026-12-17T11:21:02.737Z"
     },
     "usUnemployment": {
       "period": "2026-11",
@@ -87,7 +87,7 @@
       "prev": 4.1,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/UNRATE",
-      "checkedAt": "2026-12-16T15:42:32.073Z"
+      "checkedAt": "2026-12-17T11:20:38.432Z"
     },
     "fedRate": {
       "value": 4.25,
@@ -97,7 +97,7 @@
       "prevLow": 3.75,
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-      "checkedAt": "2026-12-16T15:42:31.713Z"
+      "checkedAt": "2026-12-17T11:20:38.128Z"
     },
     "usInflation": {
       "period": "2026-11",
@@ -105,7 +105,7 @@
       "prev": null,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/CPIAUCNS",
-      "checkedAt": "2026-12-16T15:42:32.027Z"
+      "checkedAt": "2026-12-17T11:20:38.317Z"
     },
     "euReleases": {
       "events": [
@@ -117,7 +117,7 @@
       ],
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar",
-      "checkedAt": "2026-12-16T15:42:32.712Z"
+      "checkedAt": "2026-12-17T11:20:38.797Z"
     },
     "earnings": {
       "events": [
@@ -129,7 +129,7 @@
       ],
       "source": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/earnings",
-      "checkedAt": "2026-12-16T15:42:32.687Z"
+      "checkedAt": "2026-12-17T11:20:39.195Z"
     },
     "usReleases": {
       "events": [
@@ -142,57 +142,52 @@
           "date": "2026-12-23",
           "title": "Расходы американцев и инфляция PCE",
           "hint": "Сколько тратят люди и как растут цены. Эту инфляцию ФРС смотрит в первую очередь."
-        },
-        {
-          "date": "2026-12-16",
-          "title": "Розничные продажи в США",
-          "hint": "Сколько люди потратили в магазинах за месяц."
         }
       ],
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/releases/calendar",
-      "checkedAt": "2026-12-16T15:42:39.579Z"
+      "checkedAt": "2026-12-17T11:20:45.346Z"
     },
     "news": {
       "list": [
         {
-          "title": "Боуман из ФРС поддержала повышение ставки, но не дала прогноз по снижению",
+          "title": "Центробанк Бразилии повысил прогноз инфляции, снизил рост ВВП",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3507319",
-          "time": "2026-12-16T15:09:20.000Z",
+          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3508094",
+          "time": "2026-12-17T11:16:44.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Розничные продажи в США в ноябре остались на прежнем уровне",
+          "title": "IDA Ireland: рекордные вложения в R&D, занятость выросла до 318 294",
           "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-3507082",
-          "time": "2026-12-16T13:41:28.000Z",
+          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3508059",
+          "time": "2026-12-17T11:04:18.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Рост частного сектора Великобритании замедлился до минимума за полгода",
+          "title": "Goldman ждёт замедления в Австралии, снижения ставки в 2027",
           "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-3506569",
-          "time": "2026-12-16T09:36:10.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-93CH-3507982",
+          "time": "2026-12-17T09:54:38.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Фьючерсы растут благодаря акциям ИИ; Биткоин падает",
+          "title": "Трамп наложил вето на закон о файлах Эпштейна",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3506542",
-          "time": "2026-12-16T09:08:29.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3507817",
+          "time": "2026-12-17T05:57:57.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "В 2026 году бюджет РФ вытянула дорогая нефть. Что будет в 2027-м?",
-          "text": "Война на Ближнем Востоке стала неожиданным подарком для российского бюджета, который с каждым годом становится все труднее сводить. Но положительный эффект затухает.",
-          "url": "https://www.dw.com/ru/в-2026-году-бюджет-рф-вытянула-дорогая-нефть-что-будет-в-2027-м/a-80222511?maca=rus-rss-ru-eco-6382-xml-mrss",
-          "time": "2026-12-15T04:05:00.000Z",
+          "title": "ЕС и Индия подписали соглашение о зоне свободной торговли",
+          "text": "После почти 20 лет переговоров ЕС и Индия заключили соглашение о свободной торговле. Оно предусматривает резкое снижение пошлин и открывает новые возможности для европейского бизнеса, прежде всего автопрома Германии.",
+          "url": "https://www.dw.com/ru/ес-и-индия-подписали-соглашение-о-зоне-свободной-торговли/a-80244915?maca=rus-rss-ru-eco-6382-xml-mrss",
+          "time": "2026-12-16T19:21:00.000Z",
           "source": "DW"
         }
       ],
       "missing": [],
-      "checkedAt": "2026-12-16T15:42:32.587Z"
+      "checkedAt": "2026-12-17T11:20:39.099Z"
     }
   }
 }
