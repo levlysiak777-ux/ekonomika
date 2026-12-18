@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:21:02.738Z",
+  "generatedAt": "2026-12-18T10:53:17.930Z",
   "items": {
     "nbpMeetings": {
       "dates": [
@@ -15,11 +15,10 @@
       "prev": null,
       "source": "NBP",
       "url": "https://static.nbp.pl/dane/stopy/stopy_procentowe.xml",
-      "checkedAt": "2026-12-17T11:20:38.258Z"
+      "checkedAt": "2026-12-18T10:52:46.545Z"
     },
     "ecbMeetings": {
       "dates": [
-        "2026-12-17",
         "2027-02-04",
         "2027-03-18",
         "2027-04-29",
@@ -39,7 +38,7 @@
       ],
       "source": "www.ecb.europa.eu",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-      "checkedAt": "2026-12-17T11:20:38.844Z"
+      "checkedAt": "2026-12-18T10:52:47.030Z"
     },
     "euInflation": {
       "value": 3.7,
@@ -48,7 +47,7 @@
       "preliminary": false,
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
-      "checkedAt": "2026-12-17T11:20:38.550Z"
+      "checkedAt": "2026-12-18T10:52:46.804Z"
     },
     "fedMeetings": {
       "dates": [
@@ -63,7 +62,7 @@
       ],
       "source": "www.federalreserve.gov",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "checkedAt": "2026-12-17T11:20:38.283Z"
+      "checkedAt": "2026-12-18T10:52:46.497Z"
     },
     "ecbRate": {
       "value": 2.5,
@@ -71,7 +70,7 @@
       "prev": 2.25,
       "source": "ECB",
       "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
-      "checkedAt": "2026-12-17T11:20:52.052Z"
+      "checkedAt": "2026-12-18T10:52:51.542Z"
     },
     "plInflation": {
       "value": 3.1,
@@ -79,7 +78,7 @@
       "prev": 3.5,
       "source": "GUS",
       "url": "https://api-dbw.stat.gov.pl/",
-      "checkedAt": "2026-12-17T11:21:02.737Z"
+      "checkedAt": "2026-12-18T10:53:17.928Z"
     },
     "usUnemployment": {
       "period": "2026-11",
@@ -87,7 +86,7 @@
       "prev": 4.1,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/UNRATE",
-      "checkedAt": "2026-12-17T11:20:38.432Z"
+      "checkedAt": "2026-12-18T10:52:46.542Z"
     },
     "fedRate": {
       "value": 4.25,
@@ -97,7 +96,7 @@
       "prevLow": 3.75,
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-      "checkedAt": "2026-12-17T11:20:38.128Z"
+      "checkedAt": "2026-12-18T10:52:46.541Z"
     },
     "usInflation": {
       "period": "2026-11",
@@ -105,31 +104,19 @@
       "prev": null,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/CPIAUCNS",
-      "checkedAt": "2026-12-17T11:20:38.317Z"
+      "checkedAt": "2026-12-18T10:52:46.538Z"
     },
     "euReleases": {
-      "events": [
-        {
-          "date": "2026-12-17",
-          "title": "Инфляция в еврозоне — итоговые данные",
-          "hint": "Уточнение первой оценки, обычно почти без изменений."
-        }
-      ],
+      "events": [],
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar",
-      "checkedAt": "2026-12-17T11:20:38.797Z"
+      "checkedAt": "2026-12-18T10:52:46.941Z"
     },
     "earnings": {
-      "events": [
-        {
-          "date": "2026-12-17",
-          "name": "Micron Technology",
-          "when": "после закрытия биржи в США"
-        }
-      ],
+      "events": [],
       "source": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/earnings",
-      "checkedAt": "2026-12-17T11:20:39.195Z"
+      "checkedAt": "2026-12-18T10:52:46.829Z"
     },
     "usReleases": {
       "events": [
@@ -146,48 +133,48 @@
       ],
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/releases/calendar",
-      "checkedAt": "2026-12-17T11:20:45.346Z"
+      "checkedAt": "2026-12-18T10:52:46.649Z"
     },
     "news": {
       "list": [
         {
-          "title": "Центробанк Бразилии повысил прогноз инфляции, снизил рост ВВП",
+          "title": "UBS сохраняет ставку на фунт после неожиданного решения Банка Англии",
           "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3508094",
-          "time": "2026-12-17T11:16:44.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3509245",
+          "time": "2026-12-18T10:25:28.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "IDA Ireland: рекордные вложения в R&D, занятость выросла до 318 294",
+          "title": "Манн из Банка Англии призвала раньше повышать ставки",
           "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3508059",
-          "time": "2026-12-17T11:04:18.000Z",
+          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3509236",
+          "time": "2026-12-18T10:14:59.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Goldman ждёт замедления в Австралии, снижения ставки в 2027",
+          "title": "Доходность облигаций еврозоны растет на фоне оценки трейдерами пути ставок ЕЦБ",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-93CH-3507982",
-          "time": "2026-12-17T09:54:38.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3509233",
+          "time": "2026-12-18T10:13:35.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Трамп наложил вето на закон о файлах Эпштейна",
+          "title": "Банк Финляндии повысил прогноз роста на 2027 год на фоне экспорта",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3507817",
-          "time": "2026-12-17T05:57:57.000Z",
+          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3509164",
+          "time": "2026-12-18T09:26:10.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "ЕС и Индия подписали соглашение о зоне свободной торговли",
-          "text": "После почти 20 лет переговоров ЕС и Индия заключили соглашение о свободной торговле. Оно предусматривает резкое снижение пошлин и открывает новые возможности для европейского бизнеса, прежде всего автопрома Германии.",
-          "url": "https://www.dw.com/ru/ес-и-индия-подписали-соглашение-о-зоне-свободной-торговли/a-80244915?maca=rus-rss-ru-eco-6382-xml-mrss",
-          "time": "2026-12-16T19:21:00.000Z",
+          "title": "Как испанская Inditex стала крупнейшим текстильным предприятием мира",
+          "text": "Корпорация Inditex стала самым крупным производителем текстиля в мире, обогнав прежнего лидера - компанию LVMH. В чем залог успеха испанцев? Разбиралась DW.",
+          "url": "https://www.dw.com/ru/как-испанская-inditex-стала-крупнейшим-текстильным-предприятием-мира/a-80259736?maca=rus-rss-ru-eco-6382-xml-mrss",
+          "time": "2026-12-17T19:33:00.000Z",
           "source": "DW"
         }
       ],
       "missing": [],
-      "checkedAt": "2026-12-17T11:20:39.099Z"
+      "checkedAt": "2026-12-18T10:52:46.756Z"
     }
   }
 }
