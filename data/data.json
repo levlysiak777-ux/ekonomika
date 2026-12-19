@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:53:17.930Z",
+  "generatedAt": "2026-12-19T10:25:20.519Z",
   "items": {
     "nbpMeetings": {
       "dates": [
@@ -15,7 +15,7 @@
       "prev": null,
       "source": "NBP",
       "url": "https://static.nbp.pl/dane/stopy/stopy_procentowe.xml",
-      "checkedAt": "2026-12-18T10:52:46.545Z"
+      "checkedAt": "2026-12-19T10:24:42.841Z"
     },
     "ecbMeetings": {
       "dates": [
@@ -38,7 +38,7 @@
       ],
       "source": "www.ecb.europa.eu",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-      "checkedAt": "2026-12-18T10:52:47.030Z"
+      "checkedAt": "2026-12-19T10:24:43.498Z"
     },
     "euInflation": {
       "value": 3.7,
@@ -47,7 +47,7 @@
       "preliminary": false,
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
-      "checkedAt": "2026-12-18T10:52:46.804Z"
+      "checkedAt": "2026-12-19T10:24:43.281Z"
     },
     "fedMeetings": {
       "dates": [
@@ -62,7 +62,7 @@
       ],
       "source": "www.federalreserve.gov",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "checkedAt": "2026-12-18T10:52:46.497Z"
+      "checkedAt": "2026-12-19T10:24:42.997Z"
     },
     "ecbRate": {
       "value": 2.5,
@@ -70,7 +70,7 @@
       "prev": 2.25,
       "source": "ECB",
       "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
-      "checkedAt": "2026-12-18T10:52:51.542Z"
+      "checkedAt": "2026-12-19T10:24:45.399Z"
     },
     "plInflation": {
       "value": 3.1,
@@ -78,7 +78,7 @@
       "prev": 3.5,
       "source": "GUS",
       "url": "https://api-dbw.stat.gov.pl/",
-      "checkedAt": "2026-12-18T10:53:17.928Z"
+      "checkedAt": "2026-12-19T10:25:20.517Z"
     },
     "usUnemployment": {
       "period": "2026-11",
@@ -86,7 +86,7 @@
       "prev": 4.1,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/UNRATE",
-      "checkedAt": "2026-12-18T10:52:46.542Z"
+      "checkedAt": "2026-12-19T10:24:43.107Z"
     },
     "fedRate": {
       "value": 4.25,
@@ -96,7 +96,7 @@
       "prevLow": 3.75,
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-      "checkedAt": "2026-12-18T10:52:46.541Z"
+      "checkedAt": "2026-12-19T10:24:42.790Z"
     },
     "usInflation": {
       "period": "2026-11",
@@ -104,19 +104,19 @@
       "prev": null,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/CPIAUCNS",
-      "checkedAt": "2026-12-18T10:52:46.538Z"
+      "checkedAt": "2026-12-19T10:24:42.964Z"
     },
     "euReleases": {
       "events": [],
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar",
-      "checkedAt": "2026-12-18T10:52:46.941Z"
+      "checkedAt": "2026-12-19T10:24:43.362Z"
     },
     "earnings": {
       "events": [],
       "source": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/earnings",
-      "checkedAt": "2026-12-18T10:52:46.829Z"
+      "checkedAt": "2026-12-19T10:24:44.391Z"
     },
     "usReleases": {
       "events": [
@@ -133,48 +133,41 @@
       ],
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/releases/calendar",
-      "checkedAt": "2026-12-18T10:52:46.649Z"
+      "checkedAt": "2026-12-19T10:24:49.408Z"
     },
     "news": {
       "list": [
         {
-          "title": "UBS сохраняет ставку на фунт после неожиданного решения Банка Англии",
+          "title": "Китай продлил пошлины на каучук из США, ЕС и Южной Кореи",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3509245",
-          "time": "2026-12-18T10:25:28.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3510035",
+          "time": "2026-12-19T09:49:13.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Манн из Банка Англии призвала раньше повышать ставки",
+          "title": "FAA обсуждает передачу управления самолётами ИИ - NYT",
           "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3509236",
-          "time": "2026-12-18T10:14:59.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3510031",
+          "time": "2026-12-19T08:57:14.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Доходность облигаций еврозоны растет на фоне оценки трейдерами пути ставок ЕЦБ",
+          "title": "Уильямс из ФРС: бум ИИ приведёт к росту процентных ставок",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3509233",
-          "time": "2026-12-18T10:13:35.000Z",
+          "url": "https://ru.investing.com/news/economic-indicators/article-3509698",
+          "time": "2026-12-18T16:05:30.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Банк Финляндии повысил прогноз роста на 2027 год на фоне экспорта",
+          "title": "Банк Испании сохранил прогноз роста на 2026 год на уровне 2,6%",
           "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3509164",
-          "time": "2026-12-18T09:26:10.000Z",
+          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3509321",
+          "time": "2026-12-18T11:10:53.000Z",
           "source": "Investing.com"
-        },
-        {
-          "title": "Как испанская Inditex стала крупнейшим текстильным предприятием мира",
-          "text": "Корпорация Inditex стала самым крупным производителем текстиля в мире, обогнав прежнего лидера - компанию LVMH. В чем залог успеха испанцев? Разбиралась DW.",
-          "url": "https://www.dw.com/ru/как-испанская-inditex-стала-крупнейшим-текстильным-предприятием-мира/a-80259736?maca=rus-rss-ru-eco-6382-xml-mrss",
-          "time": "2026-12-17T19:33:00.000Z",
-          "source": "DW"
         }
       ],
       "missing": [],
-      "checkedAt": "2026-12-18T10:52:46.756Z"
+      "checkedAt": "2026-12-19T10:24:43.248Z"
     }
   }
 }
