@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:25:20.519Z",
+  "generatedAt": "2026-12-20T10:30:35.944Z",
   "items": {
     "nbpMeetings": {
       "dates": [
@@ -15,7 +15,7 @@
       "prev": null,
       "source": "NBP",
       "url": "https://static.nbp.pl/dane/stopy/stopy_procentowe.xml",
-      "checkedAt": "2026-12-19T10:24:42.841Z"
+      "checkedAt": "2026-12-20T10:30:13.074Z"
     },
     "ecbMeetings": {
       "dates": [
@@ -38,7 +38,7 @@
       ],
       "source": "www.ecb.europa.eu",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-      "checkedAt": "2026-12-19T10:24:43.498Z"
+      "checkedAt": "2026-12-20T10:30:13.711Z"
     },
     "euInflation": {
       "value": 3.7,
@@ -47,7 +47,7 @@
       "preliminary": false,
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
-      "checkedAt": "2026-12-19T10:24:43.281Z"
+      "checkedAt": "2026-12-20T10:30:13.326Z"
     },
     "fedMeetings": {
       "dates": [
@@ -62,7 +62,7 @@
       ],
       "source": "www.federalreserve.gov",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "checkedAt": "2026-12-19T10:24:42.997Z"
+      "checkedAt": "2026-12-20T10:30:13.288Z"
     },
     "ecbRate": {
       "value": 2.5,
@@ -70,7 +70,7 @@
       "prev": 2.25,
       "source": "ECB",
       "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
-      "checkedAt": "2026-12-19T10:24:45.399Z"
+      "checkedAt": "2026-12-20T10:30:17.017Z"
     },
     "plInflation": {
       "value": 3.1,
@@ -78,7 +78,7 @@
       "prev": 3.5,
       "source": "GUS",
       "url": "https://api-dbw.stat.gov.pl/",
-      "checkedAt": "2026-12-19T10:25:20.517Z"
+      "checkedAt": "2026-12-20T10:30:35.939Z"
     },
     "usUnemployment": {
       "period": "2026-11",
@@ -86,7 +86,7 @@
       "prev": 4.1,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/UNRATE",
-      "checkedAt": "2026-12-19T10:24:43.107Z"
+      "checkedAt": "2026-12-20T10:30:13.844Z"
     },
     "fedRate": {
       "value": 4.25,
@@ -96,7 +96,7 @@
       "prevLow": 3.75,
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-      "checkedAt": "2026-12-19T10:24:42.790Z"
+      "checkedAt": "2026-12-20T10:30:12.959Z"
     },
     "usInflation": {
       "period": "2026-11",
@@ -104,19 +104,30 @@
       "prev": null,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/CPIAUCNS",
-      "checkedAt": "2026-12-19T10:24:42.964Z"
+      "checkedAt": "2026-12-20T10:30:14.066Z"
     },
     "euReleases": {
-      "events": [],
+      "events": [
+        {
+          "date": "2027-01-06",
+          "title": "Инфляция в еврозоне — первая оценка",
+          "hint": "Насколько подорожали товары и услуги. От этого зависят решения ЕЦБ."
+        },
+        {
+          "date": "2027-01-07",
+          "title": "Безработица в еврозоне",
+          "hint": "Доля людей, которые ищут работу и пока не нашли."
+        }
+      ],
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar",
-      "checkedAt": "2026-12-19T10:24:43.362Z"
+      "checkedAt": "2026-12-20T10:30:13.618Z"
     },
     "earnings": {
       "events": [],
       "source": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/earnings",
-      "checkedAt": "2026-12-19T10:24:44.391Z"
+      "checkedAt": "2026-12-20T10:30:13.659Z"
     },
     "usReleases": {
       "events": [
@@ -133,41 +144,27 @@
       ],
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/releases/calendar",
-      "checkedAt": "2026-12-19T10:24:49.408Z"
+      "checkedAt": "2026-12-20T10:30:19.121Z"
     },
     "news": {
       "list": [
         {
-          "title": "Китай продлил пошлины на каучук из США, ЕС и Южной Кореи",
+          "title": "Китай впервые за три года возобновил экспорт галлия в США",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3510035",
-          "time": "2026-12-19T09:49:13.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3510151",
+          "time": "2026-12-20T09:39:46.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "FAA обсуждает передачу управления самолётами ИИ - NYT",
+          "title": "Сенат США утвердил главу CFPB перед масштабными сокращениями",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3510031",
-          "time": "2026-12-19T08:57:14.000Z",
-          "source": "Investing.com"
-        },
-        {
-          "title": "Уильямс из ФРС: бум ИИ приведёт к росту процентных ставок",
-          "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-3509698",
-          "time": "2026-12-18T16:05:30.000Z",
-          "source": "Investing.com"
-        },
-        {
-          "title": "Банк Испании сохранил прогноз роста на 2026 год на уровне 2,6%",
-          "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3509321",
-          "time": "2026-12-18T11:10:53.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3510139",
+          "time": "2026-12-20T07:01:53.000Z",
           "source": "Investing.com"
         }
       ],
       "missing": [],
-      "checkedAt": "2026-12-19T10:24:43.248Z"
+      "checkedAt": "2026-12-20T10:30:13.857Z"
     }
   }
 }
