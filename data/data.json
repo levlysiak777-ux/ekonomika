@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:30:35.944Z",
+  "generatedAt": "2026-12-21T12:29:33.267Z",
   "items": {
     "nbpMeetings": {
       "dates": [
@@ -15,7 +15,7 @@
       "prev": null,
       "source": "NBP",
       "url": "https://static.nbp.pl/dane/stopy/stopy_procentowe.xml",
-      "checkedAt": "2026-12-20T10:30:13.074Z"
+      "checkedAt": "2026-12-21T12:28:33.987Z"
     },
     "ecbMeetings": {
       "dates": [
@@ -38,7 +38,7 @@
       ],
       "source": "www.ecb.europa.eu",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-      "checkedAt": "2026-12-20T10:30:13.711Z"
+      "checkedAt": "2026-12-21T12:28:34.171Z"
     },
     "euInflation": {
       "value": 3.7,
@@ -47,7 +47,7 @@
       "preliminary": false,
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
-      "checkedAt": "2026-12-20T10:30:13.326Z"
+      "checkedAt": "2026-12-21T12:28:33.767Z"
     },
     "fedMeetings": {
       "dates": [
@@ -62,7 +62,7 @@
       ],
       "source": "www.federalreserve.gov",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "checkedAt": "2026-12-20T10:30:13.288Z"
+      "checkedAt": "2026-12-21T12:28:33.679Z"
     },
     "ecbRate": {
       "value": 2.5,
@@ -78,7 +78,7 @@
       "prev": 3.5,
       "source": "GUS",
       "url": "https://api-dbw.stat.gov.pl/",
-      "checkedAt": "2026-12-20T10:30:35.939Z"
+      "checkedAt": "2026-12-21T12:29:22.044Z"
     },
     "usUnemployment": {
       "period": "2026-11",
@@ -86,7 +86,7 @@
       "prev": 4.1,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/UNRATE",
-      "checkedAt": "2026-12-20T10:30:13.844Z"
+      "checkedAt": "2026-12-21T12:28:33.883Z"
     },
     "fedRate": {
       "value": 4.25,
@@ -96,7 +96,7 @@
       "prevLow": 3.75,
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-      "checkedAt": "2026-12-20T10:30:12.959Z"
+      "checkedAt": "2026-12-21T12:28:33.924Z"
     },
     "usInflation": {
       "period": "2026-11",
@@ -104,7 +104,7 @@
       "prev": null,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/CPIAUCNS",
-      "checkedAt": "2026-12-20T10:30:14.066Z"
+      "checkedAt": "2026-12-21T12:28:33.689Z"
     },
     "euReleases": {
       "events": [
@@ -121,13 +121,13 @@
       ],
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar",
-      "checkedAt": "2026-12-20T10:30:13.618Z"
+      "checkedAt": "2026-12-21T12:28:34.052Z"
     },
     "earnings": {
       "events": [],
       "source": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/earnings",
-      "checkedAt": "2026-12-20T10:30:13.659Z"
+      "checkedAt": "2026-12-21T12:28:34.096Z"
     },
     "usReleases": {
       "events": [
@@ -144,27 +144,41 @@
       ],
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/releases/calendar",
-      "checkedAt": "2026-12-20T10:30:19.121Z"
+      "checkedAt": "2026-12-21T12:28:39.290Z"
     },
     "news": {
       "list": [
         {
-          "title": "Китай впервые за три года возобновил экспорт галлия в США",
+          "title": "Экономика Италии почти стагнирует на фоне инфляции и ставок",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3510151",
-          "time": "2026-12-20T09:39:46.000Z",
+          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3510721",
+          "time": "2026-12-21T12:15:07.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Сенат США утвердил главу CFPB перед масштабными сокращениями",
+          "title": "Бразилия: экономисты снизили прогноз ВВП, повысили инфляцию на 2027",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3510139",
-          "time": "2026-12-20T07:01:53.000Z",
+          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3510612",
+          "time": "2026-12-21T11:40:48.000Z",
+          "source": "Investing.com"
+        },
+        {
+          "title": "Доходность гособлигаций еврозоны растёт на фоне ставок ЕЦБ",
+          "text": null,
+          "url": "https://ru.investing.com/news/economy-news/article-3510609",
+          "time": "2026-12-21T11:38:23.000Z",
+          "source": "Investing.com"
+        },
+        {
+          "title": "Банк Португалии повысил прогноз роста ВВП на 2026 год до 2,4%",
+          "text": null,
+          "url": "https://ru.investing.com/news/economy-news/article-93CH-3510526",
+          "time": "2026-12-21T11:04:40.000Z",
           "source": "Investing.com"
         }
       ],
       "missing": [],
-      "checkedAt": "2026-12-20T10:30:13.857Z"
+      "checkedAt": "2026-12-21T12:28:34.990Z"
     }
   }
 }
