@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:19:42.331Z",
+  "generatedAt": "2026-12-23T11:56:15.942Z",
   "items": {
     "nbpMeetings": {
       "dates": [
@@ -15,7 +15,7 @@
       "prev": null,
       "source": "NBP",
       "url": "https://static.nbp.pl/dane/stopy/stopy_procentowe.xml",
-      "checkedAt": "2026-12-22T12:19:04.645Z"
+      "checkedAt": "2026-12-23T11:55:46.741Z"
     },
     "ecbMeetings": {
       "dates": [
@@ -38,7 +38,7 @@
       ],
       "source": "www.ecb.europa.eu",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-      "checkedAt": "2026-12-22T12:19:05.153Z"
+      "checkedAt": "2026-12-23T11:55:47.321Z"
     },
     "euInflation": {
       "value": 3.7,
@@ -47,7 +47,7 @@
       "preliminary": false,
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
-      "checkedAt": "2026-12-22T12:19:04.883Z"
+      "checkedAt": "2026-12-23T11:55:47.227Z"
     },
     "fedMeetings": {
       "dates": [
@@ -62,15 +62,15 @@
       ],
       "source": "www.federalreserve.gov",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "checkedAt": "2026-12-22T12:19:04.572Z"
+      "checkedAt": "2026-12-23T11:55:46.861Z"
     },
     "ecbRate": {
-      "value": 2.5,
-      "since": "2026-09-16",
-      "prev": 2.25,
+      "value": 2.75,
+      "since": "2026-12-23",
+      "prev": 2.5,
       "source": "ECB",
       "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
-      "checkedAt": "2026-12-22T12:19:32.986Z"
+      "checkedAt": "2026-12-23T11:55:50.315Z"
     },
     "plInflation": {
       "value": 3.1,
@@ -78,7 +78,7 @@
       "prev": 3.5,
       "source": "GUS",
       "url": "https://api-dbw.stat.gov.pl/",
-      "checkedAt": "2026-12-22T12:19:42.274Z"
+      "checkedAt": "2026-12-23T11:56:15.939Z"
     },
     "usUnemployment": {
       "period": "2026-11",
@@ -86,7 +86,7 @@
       "prev": 4.1,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/UNRATE",
-      "checkedAt": "2026-12-22T12:19:04.653Z"
+      "checkedAt": "2026-12-23T11:55:46.939Z"
     },
     "fedRate": {
       "value": 4.25,
@@ -96,7 +96,7 @@
       "prevLow": 3.75,
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-      "checkedAt": "2026-12-22T12:19:03.717Z"
+      "checkedAt": "2026-12-23T11:55:46.572Z"
     },
     "usInflation": {
       "period": "2026-11",
@@ -104,7 +104,7 @@
       "prev": null,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/CPIAUCNS",
-      "checkedAt": "2026-12-22T12:19:04.429Z"
+      "checkedAt": "2026-12-23T11:55:46.786Z"
     },
     "euReleases": {
       "events": [
@@ -121,13 +121,13 @@
       ],
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar",
-      "checkedAt": "2026-12-22T12:19:05.134Z"
+      "checkedAt": "2026-12-23T11:55:47.232Z"
     },
     "earnings": {
       "events": [],
       "source": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/earnings",
-      "checkedAt": "2026-12-22T12:19:05.193Z"
+      "checkedAt": "2026-12-23T11:55:47.276Z"
     },
     "usReleases": {
       "events": [
@@ -144,41 +144,41 @@
       ],
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/releases/calendar",
-      "checkedAt": "2026-12-22T12:19:08.470Z"
+      "checkedAt": "2026-12-23T11:55:51.033Z"
     },
     "news": {
       "list": [
         {
-          "title": "Capital Economics назвала ключевые экономические риски на 2027 год",
+          "title": "Доходности облигаций Европы и США растут перед данными по инфляции",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3511637",
-          "time": "2026-12-22T12:02:59.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3512558",
+          "time": "2026-12-23T11:30:49.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Доходности гособлигаций еврозоны растут на ожиданиях ЕЦБ",
+          "title": "Трамп: закон об экспорте чипов может спровоцировать торговую войну",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3511617",
-          "time": "2026-12-22T11:47:13.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3512501",
+          "time": "2026-12-23T10:42:00.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Госдолг Британии вырос на £8,7 млрд в ноябре, ниже прогноза",
+          "title": "ВВП Испании вырос на 0,7% в III квартале, на 2,7% за год",
           "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3511460",
-          "time": "2026-12-22T09:11:37.000Z",
+          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3512462",
+          "time": "2026-12-23T08:38:42.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Розничные продажи в Польше выросли на 5,4% в ноябре, превысив прогнозы",
+          "title": "Профицит счета текущих операций Венгрии составил €458 млн",
           "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3511413",
-          "time": "2026-12-22T08:42:01.000Z",
+          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3512450",
+          "time": "2026-12-23T08:01:54.000Z",
           "source": "Investing.com"
         }
       ],
       "missing": [],
-      "checkedAt": "2026-12-22T12:19:05.612Z"
+      "checkedAt": "2026-12-23T11:55:47.042Z"
     }
   }
 }
