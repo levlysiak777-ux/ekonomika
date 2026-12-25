@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:00:38.887Z",
+  "generatedAt": "2026-12-25T11:52:58.795Z",
   "items": {
     "nbpMeetings": {
       "dates": [
@@ -15,7 +15,7 @@
       "prev": null,
       "source": "NBP",
       "url": "https://static.nbp.pl/dane/stopy/stopy_procentowe.xml",
-      "checkedAt": "2026-12-24T12:00:07.116Z"
+      "checkedAt": "2026-12-25T11:52:20.404Z"
     },
     "ecbMeetings": {
       "dates": [
@@ -38,7 +38,7 @@
       ],
       "source": "www.ecb.europa.eu",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-      "checkedAt": "2026-12-24T12:00:07.426Z"
+      "checkedAt": "2026-12-25T11:52:20.990Z"
     },
     "euInflation": {
       "value": 3.7,
@@ -47,7 +47,7 @@
       "preliminary": false,
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
-      "checkedAt": "2026-12-24T12:00:06.852Z"
+      "checkedAt": "2026-12-25T11:52:20.802Z"
     },
     "fedMeetings": {
       "dates": [
@@ -62,7 +62,7 @@
       ],
       "source": "www.federalreserve.gov",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "checkedAt": "2026-12-24T12:00:07.050Z"
+      "checkedAt": "2026-12-25T11:52:20.447Z"
     },
     "ecbRate": {
       "value": 2.75,
@@ -70,7 +70,7 @@
       "prev": 2.5,
       "source": "ECB",
       "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
-      "checkedAt": "2026-12-24T12:00:38.886Z"
+      "checkedAt": "2026-12-25T11:52:25.364Z"
     },
     "plInflation": {
       "value": 3.1,
@@ -78,7 +78,7 @@
       "prev": 3.5,
       "source": "GUS",
       "url": "https://api-dbw.stat.gov.pl/",
-      "checkedAt": "2026-12-24T12:00:27.645Z"
+      "checkedAt": "2026-12-25T11:52:58.794Z"
     },
     "usUnemployment": {
       "period": "2026-11",
@@ -86,7 +86,7 @@
       "prev": 4.1,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/UNRATE",
-      "checkedAt": "2026-12-24T12:00:12.317Z"
+      "checkedAt": "2026-12-25T11:52:20.696Z"
     },
     "fedRate": {
       "value": 4.25,
@@ -96,7 +96,7 @@
       "prevLow": 3.75,
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-      "checkedAt": "2026-12-24T12:00:12.366Z"
+      "checkedAt": "2026-12-25T11:52:20.682Z"
     },
     "usInflation": {
       "period": "2026-11",
@@ -104,7 +104,7 @@
       "prev": null,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/CPIAUCNS",
-      "checkedAt": "2026-12-24T12:00:13.510Z"
+      "checkedAt": "2026-12-25T11:52:20.414Z"
     },
     "euReleases": {
       "events": [
@@ -121,53 +121,46 @@
       ],
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar",
-      "checkedAt": "2026-12-24T12:00:07.306Z"
+      "checkedAt": "2026-12-25T11:52:20.992Z"
     },
     "earnings": {
       "events": [],
       "source": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/earnings",
-      "checkedAt": "2026-12-24T12:00:07.328Z"
+      "checkedAt": "2026-12-25T11:52:36.940Z"
     },
     "usReleases": {
       "events": [],
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/releases/calendar",
-      "checkedAt": "2026-12-24T12:00:18.236Z"
+      "checkedAt": "2026-12-25T11:52:23.354Z"
     },
     "news": {
       "list": [
         {
-          "title": "Стурнарас: ЕЦБ почти наверняка сделает паузу в повышении ставок",
+          "title": "Таможня Южной Кореи сообщила об утечке данных после кибератаки с ИИ",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3513218",
-          "time": "2026-12-24T10:37:21.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3513498",
+          "time": "2026-12-25T10:49:52.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Инфляция в США остаётся высокой, перемирие с Китаем продлено",
+          "title": "Китай грозит ответными мерами из-за новых чип-ограничений США",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3513199",
-          "time": "2026-12-24T09:02:51.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3513489",
+          "time": "2026-12-25T08:49:48.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Базовый индекс PCE в США вырос на 3,4% в ноябре",
+          "title": "Инфляция в Токио выросла до максимума за 18 месяцев в декабре",
           "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-3512681",
-          "time": "2026-12-23T13:39:23.000Z",
-          "source": "Investing.com"
-        },
-        {
-          "title": "Базовый индекс PCE в США не изменился в ноябре — Truflation",
-          "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-3512668",
-          "time": "2026-12-23T13:17:51.000Z",
+          "url": "https://ru.investing.com/news/economic-indicators/article-3513455",
+          "time": "2026-12-25T01:16:45.000Z",
           "source": "Investing.com"
         }
       ],
       "missing": [],
-      "checkedAt": "2026-12-24T12:00:07.587Z"
+      "checkedAt": "2026-12-25T11:52:22.374Z"
     }
   }
 }
