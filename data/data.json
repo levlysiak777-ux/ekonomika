@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:52:58.795Z",
+  "generatedAt": "2026-12-26T11:22:30.789Z",
   "items": {
     "nbpMeetings": {
       "dates": [
@@ -15,7 +15,7 @@
       "prev": null,
       "source": "NBP",
       "url": "https://static.nbp.pl/dane/stopy/stopy_procentowe.xml",
-      "checkedAt": "2026-12-25T11:52:20.404Z"
+      "checkedAt": "2026-12-26T11:21:52.352Z"
     },
     "ecbMeetings": {
       "dates": [
@@ -38,7 +38,7 @@
       ],
       "source": "www.ecb.europa.eu",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-      "checkedAt": "2026-12-25T11:52:20.990Z"
+      "checkedAt": "2026-12-26T11:21:52.864Z"
     },
     "euInflation": {
       "value": 3.7,
@@ -47,7 +47,7 @@
       "preliminary": false,
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
-      "checkedAt": "2026-12-25T11:52:20.802Z"
+      "checkedAt": "2026-12-26T11:21:52.641Z"
     },
     "fedMeetings": {
       "dates": [
@@ -62,7 +62,7 @@
       ],
       "source": "www.federalreserve.gov",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "checkedAt": "2026-12-25T11:52:20.447Z"
+      "checkedAt": "2026-12-26T11:21:52.212Z"
     },
     "ecbRate": {
       "value": 2.75,
@@ -70,7 +70,7 @@
       "prev": 2.5,
       "source": "ECB",
       "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
-      "checkedAt": "2026-12-25T11:52:25.364Z"
+      "checkedAt": "2026-12-26T11:21:59.465Z"
     },
     "plInflation": {
       "value": 3.1,
@@ -78,7 +78,7 @@
       "prev": 3.5,
       "source": "GUS",
       "url": "https://api-dbw.stat.gov.pl/",
-      "checkedAt": "2026-12-25T11:52:58.794Z"
+      "checkedAt": "2026-12-26T11:22:30.782Z"
     },
     "usUnemployment": {
       "period": "2026-11",
@@ -86,7 +86,7 @@
       "prev": 4.1,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/UNRATE",
-      "checkedAt": "2026-12-25T11:52:20.696Z"
+      "checkedAt": "2026-12-26T11:21:52.301Z"
     },
     "fedRate": {
       "value": 4.25,
@@ -96,7 +96,7 @@
       "prevLow": 3.75,
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-      "checkedAt": "2026-12-25T11:52:20.682Z"
+      "checkedAt": "2026-12-26T11:21:52.070Z"
     },
     "usInflation": {
       "period": "2026-11",
@@ -104,7 +104,7 @@
       "prev": null,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/CPIAUCNS",
-      "checkedAt": "2026-12-25T11:52:20.414Z"
+      "checkedAt": "2026-12-26T11:21:52.267Z"
     },
     "euReleases": {
       "events": [
@@ -121,34 +121,34 @@
       ],
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar",
-      "checkedAt": "2026-12-25T11:52:20.992Z"
+      "checkedAt": "2026-12-26T11:21:52.801Z"
     },
     "earnings": {
       "events": [],
       "source": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/earnings",
-      "checkedAt": "2026-12-25T11:52:36.940Z"
+      "checkedAt": "2026-12-26T11:21:52.693Z"
     },
     "usReleases": {
       "events": [],
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/releases/calendar",
-      "checkedAt": "2026-12-25T11:52:23.354Z"
+      "checkedAt": "2026-12-26T11:21:55.059Z"
     },
     "news": {
       "list": [
         {
-          "title": "Таможня Южной Кореи сообщила об утечке данных после кибератаки с ИИ",
+          "title": "Эфиопия отвергла обвинения в атаках RSF со своей территории",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3513498",
-          "time": "2026-12-25T10:49:52.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3513547",
+          "time": "2026-12-26T08:05:38.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Китай грозит ответными мерами из-за новых чип-ограничений США",
+          "title": "Южная Корея начала проектирование атомной подлодки",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3513489",
-          "time": "2026-12-25T08:49:48.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3513543",
+          "time": "2026-12-26T04:36:53.000Z",
           "source": "Investing.com"
         },
         {
@@ -160,7 +160,7 @@
         }
       ],
       "missing": [],
-      "checkedAt": "2026-12-25T11:52:22.374Z"
+      "checkedAt": "2026-12-26T11:21:53.066Z"
     }
   }
 }
