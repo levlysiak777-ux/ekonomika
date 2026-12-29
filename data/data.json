@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T13:48:05.313Z",
+  "generatedAt": "2026-12-29T13:13:14.723Z",
   "items": {
     "nbpMeetings": {
       "dates": [
@@ -15,7 +15,7 @@
       "prev": null,
       "source": "NBP",
       "url": "https://static.nbp.pl/dane/stopy/stopy_procentowe.xml",
-      "checkedAt": "2026-12-28T13:47:27.204Z"
+      "checkedAt": "2026-12-29T13:12:53.737Z"
     },
     "ecbMeetings": {
       "dates": [
@@ -38,7 +38,7 @@
       ],
       "source": "www.ecb.europa.eu",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-      "checkedAt": "2026-12-28T13:47:27.725Z"
+      "checkedAt": "2026-12-29T13:12:53.741Z"
     },
     "euInflation": {
       "value": 3.7,
@@ -47,7 +47,7 @@
       "preliminary": false,
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
-      "checkedAt": "2026-12-28T13:47:27.483Z"
+      "checkedAt": "2026-12-29T13:12:53.587Z"
     },
     "fedMeetings": {
       "dates": [
@@ -62,7 +62,7 @@
       ],
       "source": "www.federalreserve.gov",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "checkedAt": "2026-12-28T13:47:27.153Z"
+      "checkedAt": "2026-12-29T13:12:53.418Z"
     },
     "ecbRate": {
       "value": 2.75,
@@ -70,7 +70,7 @@
       "prev": 2.5,
       "source": "ECB",
       "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
-      "checkedAt": "2026-12-28T13:47:35.766Z"
+      "checkedAt": "2026-12-29T13:12:54.745Z"
     },
     "plInflation": {
       "value": 3.1,
@@ -78,7 +78,7 @@
       "prev": 3.5,
       "source": "GUS",
       "url": "https://api-dbw.stat.gov.pl/",
-      "checkedAt": "2026-12-28T13:48:05.306Z"
+      "checkedAt": "2026-12-29T13:13:14.721Z"
     },
     "usUnemployment": {
       "period": "2026-11",
@@ -86,7 +86,7 @@
       "prev": 4.1,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/UNRATE",
-      "checkedAt": "2026-12-28T13:47:27.219Z"
+      "checkedAt": "2026-12-29T13:12:53.555Z"
     },
     "fedRate": {
       "value": 4.25,
@@ -96,7 +96,7 @@
       "prevLow": 3.75,
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-      "checkedAt": "2026-12-28T13:47:26.931Z"
+      "checkedAt": "2026-12-29T13:12:53.536Z"
     },
     "usInflation": {
       "period": "2026-11",
@@ -104,7 +104,7 @@
       "prev": null,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/CPIAUCNS",
-      "checkedAt": "2026-12-28T13:47:27.165Z"
+      "checkedAt": "2026-12-29T13:12:53.524Z"
     },
     "euReleases": {
       "events": [
@@ -121,46 +121,53 @@
       ],
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar",
-      "checkedAt": "2026-12-28T13:47:27.671Z"
+      "checkedAt": "2026-12-29T13:12:53.665Z"
     },
     "earnings": {
       "events": [],
       "source": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/earnings",
-      "checkedAt": "2026-12-28T13:47:27.536Z"
+      "checkedAt": "2026-12-29T13:12:53.684Z"
     },
     "usReleases": {
       "events": [],
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/releases/calendar",
-      "checkedAt": "2026-12-28T13:47:30.080Z"
+      "checkedAt": "2026-12-29T13:12:55.294Z"
     },
     "news": {
       "list": [
         {
-          "title": "Глава Банка Израиля уйдет в отставку в марте",
+          "title": "Новый закон о чипах осложнит отношения США и Китая: чего ждать",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-93CH-3513682",
-          "time": "2026-12-28T09:34:35.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3514339",
+          "time": "2026-12-29T12:31:25.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Ограничения против КНР, Куба, спад в ИИ: рынок",
+          "title": "Напряжённость вокруг Кубы, нефть и ставка ФРС: обзор рынков",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3513675",
-          "time": "2026-12-28T08:52:07.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3514258",
+          "time": "2026-12-29T08:58:19.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Промпроизводство и розница в Японии хуже ожиданий",
+          "title": "Индия наращивает импорт сахара на фоне падения цен и слабого урожая",
           "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-3513606",
-          "time": "2026-12-28T00:27:01.000Z",
+          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3514218",
+          "time": "2026-12-29T06:55:52.000Z",
           "source": "Investing.com"
+        },
+        {
+          "title": "ЕС отказывается от газа из РФ. Может ли Германия его вернуть?",
+          "text": "С 1 января Евросоюз запрещает импорт российского СПГ. В Германии тем временем дорожает газ, а отдельные политики призывают возобновить поставки из России. Насколько это реально и от чего теперь зависят цены на газ в ФРГ?",
+          "url": "https://www.dw.com/ru/ес-отказывается-от-газа-из-рф-может-ли-германия-его-вернуть/a-80309504?maca=rus-rss-ru-eco-6382-xml-mrss",
+          "time": "2026-12-29T04:31:00.000Z",
+          "source": "DW"
         }
       ],
       "missing": [],
-      "checkedAt": "2026-12-28T13:47:28.391Z"
+      "checkedAt": "2026-12-29T13:12:53.805Z"
     }
   }
 }
