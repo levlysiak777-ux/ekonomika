@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:26:20.543Z",
+  "generatedAt": "2026-12-31T12:48:31.795Z",
   "items": {
     "nbpMeetings": {
       "dates": [
@@ -15,7 +15,7 @@
       "prev": null,
       "source": "NBP",
       "url": "https://static.nbp.pl/dane/stopy/stopy_procentowe.xml",
-      "checkedAt": "2026-12-30T12:25:59.769Z"
+      "checkedAt": "2026-12-31T12:48:08.048Z"
     },
     "ecbMeetings": {
       "dates": [
@@ -38,7 +38,7 @@
       ],
       "source": "www.ecb.europa.eu",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-      "checkedAt": "2026-12-30T12:26:00.206Z"
+      "checkedAt": "2026-12-31T12:48:08.376Z"
     },
     "euInflation": {
       "value": 3.7,
@@ -47,7 +47,7 @@
       "preliminary": false,
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
-      "checkedAt": "2026-12-30T12:26:00.024Z"
+      "checkedAt": "2026-12-31T12:48:07.982Z"
     },
     "fedMeetings": {
       "dates": [
@@ -62,7 +62,7 @@
       ],
       "source": "www.federalreserve.gov",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "checkedAt": "2026-12-30T12:25:59.767Z"
+      "checkedAt": "2026-12-31T12:48:07.727Z"
     },
     "ecbRate": {
       "value": 2.75,
@@ -70,7 +70,7 @@
       "prev": 2.5,
       "source": "ECB",
       "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
-      "checkedAt": "2026-12-30T12:26:03.161Z"
+      "checkedAt": "2026-12-31T12:48:09.511Z"
     },
     "plInflation": {
       "value": 3.1,
@@ -78,7 +78,7 @@
       "prev": 3.5,
       "source": "GUS",
       "url": "https://api-dbw.stat.gov.pl/",
-      "checkedAt": "2026-12-30T12:26:20.542Z"
+      "checkedAt": "2026-12-31T12:48:31.793Z"
     },
     "usUnemployment": {
       "period": "2026-11",
@@ -86,7 +86,7 @@
       "prev": 4.1,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/UNRATE",
-      "checkedAt": "2026-12-30T12:25:59.922Z"
+      "checkedAt": "2026-12-31T12:48:07.837Z"
     },
     "fedRate": {
       "value": 4.25,
@@ -96,7 +96,7 @@
       "prevLow": 3.75,
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-      "checkedAt": "2026-12-30T12:26:00.489Z"
+      "checkedAt": "2026-12-31T12:48:07.807Z"
     },
     "usInflation": {
       "period": "2026-11",
@@ -104,7 +104,7 @@
       "prev": null,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/CPIAUCNS",
-      "checkedAt": "2026-12-30T12:26:00.495Z"
+      "checkedAt": "2026-12-31T12:48:07.908Z"
     },
     "euReleases": {
       "events": [
@@ -121,60 +121,71 @@
       ],
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar",
-      "checkedAt": "2026-12-30T12:26:00.187Z"
+      "checkedAt": "2026-12-31T12:48:08.187Z"
     },
     "earnings": {
-      "events": [],
+      "events": [
+        {
+          "date": "2027-01-14",
+          "name": "J P Morgan Chase & Co",
+          "when": "до открытия биржи в США"
+        },
+        {
+          "date": "2027-01-14",
+          "name": "Wells Fargo &",
+          "when": "до открытия биржи в США"
+        }
+      ],
       "source": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/earnings",
-      "checkedAt": "2026-12-30T12:26:00.236Z"
+      "checkedAt": "2026-12-31T12:48:08.346Z"
     },
     "usReleases": {
       "events": [],
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/releases/calendar",
-      "checkedAt": "2026-12-30T12:26:06.305Z"
+      "checkedAt": "2026-12-31T12:48:12.803Z"
     },
     "news": {
       "list": [
         {
-          "title": "Инфляция в Португалии замедлилась до 3,0% в декабре",
+          "title": "TD Cowen: 2027 год начнётся с 10 вопросов о политике США",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3514840",
-          "time": "2026-12-30T11:17:31.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3515480",
+          "time": "2026-12-31T12:43:08.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Инфляция в Испании упала в декабре до 3,5% из-за топлива",
+          "title": "Morgan Stanley: ФРС повысит ставку трижды в 2027 году",
           "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-93CH-3514795",
-          "time": "2026-12-30T09:06:22.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3515452",
+          "time": "2026-12-31T11:38:26.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Рост цен на жилье в Британии почти остановился, Лондон дешевеет",
-          "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-3514774",
-          "time": "2026-12-30T08:18:43.000Z",
-          "source": "Investing.com"
-        },
-        {
-          "title": "Китай: экспортные ограничения США угрожают чипам Тайваня",
-          "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3514718",
-          "time": "2026-12-30T05:28:03.000Z",
-          "source": "Investing.com"
-        },
-        {
-          "title": "ЕС отказывается от газа из РФ. Может ли Германия его вернуть?",
-          "text": "С 1 января Евросоюз запрещает импорт российского СПГ. В Германии тем временем дорожает газ, а отдельные политики призывают возобновить поставки из России. Насколько это реально и от чего теперь зависят цены на газ в ФРГ?",
-          "url": "https://www.dw.com/ru/ес-отказывается-от-газа-из-рф-может-ли-германия-его-вернуть/a-80309504?maca=rus-rss-ru-eco-6382-xml-mrss",
-          "time": "2026-12-29T04:31:00.000Z",
+          "title": "Бензин в Германии дорожает: поможет ли план правительства",
+          "text": "С нового года топливо в Германии может подорожать на 20-30 центов за литр. Власти вводят потолок цен на заправках, но в его эффективности сомневаются даже в правящей коалиции. Какие есть альтернативы?",
+          "url": "https://www.dw.com/ru/бензин-в-германии-дорожает-поможет-ли-план-правительства/a-80322886?maca=rus-rss-ru-eco-6382-xml-mrss",
+          "time": "2026-12-31T08:01:00.000Z",
           "source": "DW"
+        },
+        {
+          "title": "Пять главных рисков для мировой экономики в 2027 году",
+          "text": "Война с Ираном, торговые пошлины Трампа, инфляция, рост госдолга и опасения по поводу будущего искусственного интеллекта. DW о том, какие угрозы могут привести к резкому замедлению мировой экономики в 2027 году.",
+          "url": "https://www.dw.com/ru/пять-главных-рисков-для-мировой-экономики-в-2027-году/a-80321201?maca=rus-rss-ru-eco-6382-xml-mrss",
+          "time": "2026-12-31T07:00:00.000Z",
+          "source": "DW"
+        },
+        {
+          "title": "Активность в промышленности Китая падает третий месяц подряд",
+          "text": null,
+          "url": "https://ru.investing.com/news/economic-indicators/article-3515300",
+          "time": "2026-12-31T01:47:38.000Z",
+          "source": "Investing.com"
         }
       ],
       "missing": [],
-      "checkedAt": "2026-12-30T12:26:00.237Z"
+      "checkedAt": "2026-12-31T12:48:08.484Z"
     }
   }
 }
