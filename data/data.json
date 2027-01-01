@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:48:31.795Z",
+  "generatedAt": "2027-01-01T13:18:41.507Z",
   "items": {
     "nbpMeetings": {
       "dates": [
@@ -15,7 +15,7 @@
       "prev": null,
       "source": "NBP",
       "url": "https://static.nbp.pl/dane/stopy/stopy_procentowe.xml",
-      "checkedAt": "2026-12-31T12:48:08.048Z"
+      "checkedAt": "2027-01-01T13:18:22.781Z"
     },
     "ecbMeetings": {
       "dates": [
@@ -38,7 +38,7 @@
       ],
       "source": "www.ecb.europa.eu",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-      "checkedAt": "2026-12-31T12:48:08.376Z"
+      "checkedAt": "2027-01-01T13:18:23.249Z"
     },
     "euInflation": {
       "value": 3.7,
@@ -47,7 +47,7 @@
       "preliminary": false,
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
-      "checkedAt": "2026-12-31T12:48:07.982Z"
+      "checkedAt": "2027-01-01T13:18:23.042Z"
     },
     "fedMeetings": {
       "dates": [
@@ -62,7 +62,7 @@
       ],
       "source": "www.federalreserve.gov",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "checkedAt": "2026-12-31T12:48:07.727Z"
+      "checkedAt": "2027-01-01T13:18:22.803Z"
     },
     "ecbRate": {
       "value": 2.75,
@@ -70,7 +70,7 @@
       "prev": 2.5,
       "source": "ECB",
       "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
-      "checkedAt": "2026-12-31T12:48:09.511Z"
+      "checkedAt": "2027-01-01T13:18:26.777Z"
     },
     "plInflation": {
       "value": 3.1,
@@ -78,7 +78,7 @@
       "prev": 3.5,
       "source": "GUS",
       "url": "https://api-dbw.stat.gov.pl/",
-      "checkedAt": "2026-12-31T12:48:31.793Z"
+      "checkedAt": "2027-01-01T13:18:41.505Z"
     },
     "usUnemployment": {
       "period": "2026-11",
@@ -86,7 +86,7 @@
       "prev": 4.1,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/UNRATE",
-      "checkedAt": "2026-12-31T12:48:07.837Z"
+      "checkedAt": "2027-01-01T13:18:22.941Z"
     },
     "fedRate": {
       "value": 4.25,
@@ -96,7 +96,7 @@
       "prevLow": 3.75,
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-      "checkedAt": "2026-12-31T12:48:07.807Z"
+      "checkedAt": "2027-01-01T13:18:22.817Z"
     },
     "usInflation": {
       "period": "2026-11",
@@ -104,7 +104,7 @@
       "prev": null,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/CPIAUCNS",
-      "checkedAt": "2026-12-31T12:48:07.908Z"
+      "checkedAt": "2027-01-01T13:18:22.824Z"
     },
     "euReleases": {
       "events": [
@@ -121,10 +121,15 @@
       ],
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar",
-      "checkedAt": "2026-12-31T12:48:08.187Z"
+      "checkedAt": "2027-01-01T13:18:23.244Z"
     },
     "earnings": {
       "events": [
+        {
+          "date": "2027-01-14",
+          "name": "TSMC",
+          "when": "до открытия биржи в США"
+        },
         {
           "date": "2027-01-14",
           "name": "J P Morgan Chase & Co",
@@ -134,32 +139,49 @@
           "date": "2027-01-14",
           "name": "Wells Fargo &",
           "when": "до открытия биржи в США"
+        },
+        {
+          "date": "2027-01-15",
+          "name": "Bank of America",
+          "when": "до открытия биржи в США"
+        },
+        {
+          "date": "2027-01-15",
+          "name": "UnitedHealth",
+          "when": "до открытия биржи в США"
         }
       ],
       "source": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/earnings",
-      "checkedAt": "2026-12-31T12:48:08.346Z"
+      "checkedAt": "2027-01-01T13:18:23.489Z"
     },
     "usReleases": {
       "events": [],
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/releases/calendar",
-      "checkedAt": "2026-12-31T12:48:12.803Z"
+      "checkedAt": "2027-01-01T13:18:27.977Z"
     },
     "news": {
       "list": [
         {
-          "title": "TD Cowen: 2027 год начнётся с 10 вопросов о политике США",
+          "title": "Китай грозит ответными мерами из-за запрета на свои авто в США",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3515480",
-          "time": "2026-12-31T12:43:08.000Z",
+          "url": "https://ru.investing.com/news/economy-news/article-3515781",
+          "time": "2027-01-01T08:18:42.000Z",
           "source": "Investing.com"
         },
         {
-          "title": "Morgan Stanley: ФРС повысит ставку трижды в 2027 году",
+          "title": "Профицит торгового баланса Южной Кореи в декабре достиг рекорда",
           "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3515452",
-          "time": "2026-12-31T11:38:26.000Z",
+          "url": "https://ru.investing.com/news/economic-indicators/article-3515765",
+          "time": "2027-01-01T00:09:49.000Z",
+          "source": "Investing.com"
+        },
+        {
+          "title": "Трамп вводит 35% пошлину на импорт авто из Канады",
+          "text": null,
+          "url": "https://ru.investing.com/news/economy-news/article-3515742",
+          "time": "2026-12-31T23:08:24.000Z",
           "source": "Investing.com"
         },
         {
@@ -175,17 +197,10 @@
           "url": "https://www.dw.com/ru/пять-главных-рисков-для-мировой-экономики-в-2027-году/a-80321201?maca=rus-rss-ru-eco-6382-xml-mrss",
           "time": "2026-12-31T07:00:00.000Z",
           "source": "DW"
-        },
-        {
-          "title": "Активность в промышленности Китая падает третий месяц подряд",
-          "text": null,
-          "url": "https://ru.investing.com/news/economic-indicators/article-3515300",
-          "time": "2026-12-31T01:47:38.000Z",
-          "source": "Investing.com"
         }
       ],
       "missing": [],
-      "checkedAt": "2026-12-31T12:48:08.484Z"
+      "checkedAt": "2027-01-01T13:18:23.416Z"
     }
   }
 }
