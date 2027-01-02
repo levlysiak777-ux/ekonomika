@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:18:41.507Z",
+  "generatedAt": "2027-01-02T11:50:51.993Z",
   "items": {
     "nbpMeetings": {
       "dates": [
@@ -15,7 +15,7 @@
       "prev": null,
       "source": "NBP",
       "url": "https://static.nbp.pl/dane/stopy/stopy_procentowe.xml",
-      "checkedAt": "2027-01-01T13:18:22.781Z"
+      "checkedAt": "2027-01-02T11:50:31.306Z"
     },
     "ecbMeetings": {
       "dates": [
@@ -38,7 +38,7 @@
       ],
       "source": "www.ecb.europa.eu",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-      "checkedAt": "2027-01-01T13:18:23.249Z"
+      "checkedAt": "2027-01-02T11:50:31.826Z"
     },
     "euInflation": {
       "value": 3.7,
@@ -47,7 +47,7 @@
       "preliminary": false,
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
-      "checkedAt": "2027-01-01T13:18:23.042Z"
+      "checkedAt": "2027-01-02T11:50:31.562Z"
     },
     "fedMeetings": {
       "dates": [
@@ -62,7 +62,7 @@
       ],
       "source": "www.federalreserve.gov",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "checkedAt": "2027-01-01T13:18:22.803Z"
+      "checkedAt": "2027-01-02T11:50:31.394Z"
     },
     "ecbRate": {
       "value": 2.75,
@@ -70,7 +70,7 @@
       "prev": 2.5,
       "source": "ECB",
       "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
-      "checkedAt": "2027-01-01T13:18:26.777Z"
+      "checkedAt": "2027-01-02T11:50:36.370Z"
     },
     "plInflation": {
       "value": 3.1,
@@ -78,7 +78,7 @@
       "prev": 3.5,
       "source": "GUS",
       "url": "https://api-dbw.stat.gov.pl/",
-      "checkedAt": "2027-01-01T13:18:41.505Z"
+      "checkedAt": "2027-01-02T11:50:51.992Z"
     },
     "usUnemployment": {
       "period": "2026-11",
@@ -86,7 +86,7 @@
       "prev": 4.1,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/UNRATE",
-      "checkedAt": "2027-01-01T13:18:22.941Z"
+      "checkedAt": "2027-01-02T11:50:31.517Z"
     },
     "fedRate": {
       "value": 4.25,
@@ -96,7 +96,7 @@
       "prevLow": 3.75,
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
-      "checkedAt": "2027-01-01T13:18:22.817Z"
+      "checkedAt": "2027-01-02T11:50:31.242Z"
     },
     "usInflation": {
       "period": "2026-11",
@@ -104,7 +104,7 @@
       "prev": null,
       "source": "FRED (BLS)",
       "url": "https://fred.stlouisfed.org/series/CPIAUCNS",
-      "checkedAt": "2027-01-01T13:18:22.824Z"
+      "checkedAt": "2027-01-02T11:50:31.339Z"
     },
     "euReleases": {
       "events": [
@@ -121,7 +121,7 @@
       ],
       "source": "Eurostat",
       "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar",
-      "checkedAt": "2027-01-01T13:18:23.244Z"
+      "checkedAt": "2027-01-02T11:50:31.757Z"
     },
     "earnings": {
       "events": [
@@ -153,13 +153,13 @@
       ],
       "source": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/earnings",
-      "checkedAt": "2027-01-01T13:18:23.489Z"
+      "checkedAt": "2027-01-02T11:50:31.825Z"
     },
     "usReleases": {
       "events": [],
       "source": "FRED",
       "url": "https://fred.stlouisfed.org/releases/calendar",
-      "checkedAt": "2027-01-01T13:18:27.977Z"
+      "checkedAt": "2027-01-02T11:50:36.277Z"
     },
     "news": {
       "list": [
@@ -176,31 +176,10 @@
           "url": "https://ru.investing.com/news/economic-indicators/article-3515765",
           "time": "2027-01-01T00:09:49.000Z",
           "source": "Investing.com"
-        },
-        {
-          "title": "Трамп вводит 35% пошлину на импорт авто из Канады",
-          "text": null,
-          "url": "https://ru.investing.com/news/economy-news/article-3515742",
-          "time": "2026-12-31T23:08:24.000Z",
-          "source": "Investing.com"
-        },
-        {
-          "title": "Бензин в Германии дорожает: поможет ли план правительства",
-          "text": "С нового года топливо в Германии может подорожать на 20-30 центов за литр. Власти вводят потолок цен на заправках, но в его эффективности сомневаются даже в правящей коалиции. Какие есть альтернативы?",
-          "url": "https://www.dw.com/ru/бензин-в-германии-дорожает-поможет-ли-план-правительства/a-80322886?maca=rus-rss-ru-eco-6382-xml-mrss",
-          "time": "2026-12-31T08:01:00.000Z",
-          "source": "DW"
-        },
-        {
-          "title": "Пять главных рисков для мировой экономики в 2027 году",
-          "text": "Война с Ираном, торговые пошлины Трампа, инфляция, рост госдолга и опасения по поводу будущего искусственного интеллекта. DW о том, какие угрозы могут привести к резкому замедлению мировой экономики в 2027 году.",
-          "url": "https://www.dw.com/ru/пять-главных-рисков-для-мировой-экономики-в-2027-году/a-80321201?maca=rus-rss-ru-eco-6382-xml-mrss",
-          "time": "2026-12-31T07:00:00.000Z",
-          "source": "DW"
         }
       ],
       "missing": [],
-      "checkedAt": "2027-01-01T13:18:23.416Z"
+      "checkedAt": "2027-01-02T11:50:31.721Z"
     }
   }
 }
